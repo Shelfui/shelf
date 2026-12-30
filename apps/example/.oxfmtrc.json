@@ -1,4 +1,0 @@
-{
-  "printWidth": 100,
-  "ignorePatterns": ["dist/**", ".shelf/**", "bun.lock", "**/*.md"]
-}

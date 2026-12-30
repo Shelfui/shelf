@@ -9,17 +9,18 @@ export function length(value: number, role: LengthRole, context: WalkContext): L
 }
 
 export function align(value: string, path: string): NonNullable<FrameNode["layout"]>["align"] {
-  if (["normal", "stretch", "flex-start", "start"].includes(value)) return "start";
+  if (["normal", "stretch", "flex-start", "start", "self-start", "flow-start"].includes(value))
+    return "start";
   if (value === "center") return "center";
-  if (["flex-end", "end"].includes(value)) return "end";
+  if (["flex-end", "end", "self-end", "flow-end"].includes(value)) return "end";
   if (value === "baseline") return "baseline";
   throw new CaptureError(`${path}: align-items: ${value} isn't supported in Figma.`);
 }
 
 export function justify(value: string, path: string): NonNullable<FrameNode["layout"]>["justify"] {
-  if (["normal", "flex-start", "start"].includes(value)) return "start";
+  if (["normal", "flex-start", "start", "self-start", "flow-start"].includes(value)) return "start";
   if (value === "center") return "center";
-  if (["flex-end", "end"].includes(value)) return "end";
+  if (["flex-end", "end", "self-end", "flow-end"].includes(value)) return "end";
   if (value === "space-between") return "space-between";
   throw new CaptureError(`${path}: justify-content: ${value} isn't supported in Figma.`);
 }

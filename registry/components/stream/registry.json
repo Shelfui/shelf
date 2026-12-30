@@ -20,9 +20,9 @@
     }
   ],
   "dependencies": {
-    "@stylexjs/stylex": "^0.19.1",
-    "marked": "^18.1.2",
-    "remend": "^1.4.0"
+    "@stylexjs/stylex": "^0.19.2",
+    "marked": "^18.4.5",
+    "remend": "^1.5.3"
   },
   "shelfDependencies": ["code-block", "foundations", "utils"]
 }

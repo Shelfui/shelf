@@ -37,7 +37,7 @@ apps/registry/   the registry site that shelf build publishes
 
 ## Development
 
-Shelf uses [Bun](https://bun.sh).
+Shelf uses [Bun](https://bun.sh) 1.5.
 
 ```bash
 bun install

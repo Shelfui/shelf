@@ -2,7 +2,7 @@
   "items": {
     "badge": {
       "dependencies": {
-        "@stylexjs/stylex": "^0.19.1"
+        "@stylexjs/stylex": "^0.19.2"
       },
       "files": {
         "src/components/ui/badge.tsx": {
@@ -10,10 +10,10 @@
           "source": "badge.tsx"
         }
       },
-      "installedAt": "2026-09-28T13:00:19.056Z",
+      "installedAt": "2026-12-30T13:45:18.891Z",
       "path": "components/badge",
       "registry": "../../registry",
-      "revision": "c0fb971595022574d32a859d4793c970004609da9deb6e6c9a4e24f5fc469c2c",
+      "revision": "ac3a9d9df4163eff1e6a01ddcb17eed99339cd10d7b02355e020e2ca0bfa508b",
       "shelfDependencies": [
         "foundations",
         "utils"
@@ -22,19 +22,19 @@
     },
     "button": {
       "dependencies": {
-        "@base-ui/react": "^1.8.0",
-        "@stylexjs/stylex": "^0.19.1"
+        "@base-ui/react": "^1.10.0",
+        "@stylexjs/stylex": "^0.19.2"
       },
       "files": {
         "src/components/ui/button.tsx": {
-          "baseHash": "f8a7f3d6d419a6a4c62757922f484534fe077c53145f40f1732ee0db83cf9420",
+          "baseHash": "079fe0d30597de978618c87a1f54228227c7f9c69a42438939618a3424fb0921",
           "source": "button.tsx"
         }
       },
-      "installedAt": "2026-09-30T14:45:58.430Z",
+      "installedAt": "2026-12-30T14:02:54.245Z",
       "path": "components/button",
       "registry": "../../registry",
-      "revision": "d71e652bd163a39ce2ebce57bd0c1d5ccb49f9532e82f5ba05cfeab4dd681caf",
+      "revision": "4f92df00bdeae21c8c21c75a96b66d34ef09cfa7c24808920159f30522031149",
       "shelfDependencies": [
         "foundations",
         "utils"
@@ -43,7 +43,7 @@
     },
     "empty": {
       "dependencies": {
-        "@stylexjs/stylex": "^0.19.1"
+        "@stylexjs/stylex": "^0.19.2"
       },
       "files": {
         "src/components/ui/empty.tsx": {
@@ -51,10 +51,10 @@
           "source": "empty.tsx"
         }
       },
-      "installedAt": "2026-09-28T13:00:19.056Z",
+      "installedAt": "2026-12-30T13:45:18.891Z",
       "path": "components/empty",
       "registry": "../../registry",
-      "revision": "5ac5026553dd80d83bf00255b0c7747e267a305566f372569099d5cc579bcbf9",
+      "revision": "88ccdcc1d235522a7883e320f5e7bf58639c88531b2e7ea9571cfae4554f708f",
       "shelfDependencies": [
         "foundations",
         "utils"
@@ -63,9 +63,9 @@
     },
     "foundations": {
       "dependencies": {
-        "@fontsource-variable/geist": "^5.3.0",
-        "@fontsource-variable/geist-mono": "^5.3.0",
-        "@stylexjs/stylex": "^0.19.1"
+        "@fontsource-variable/geist": "^6.0.1",
+        "@fontsource-variable/geist-mono": "^6.0.1",
+        "@stylexjs/stylex": "^0.19.2"
       },
       "files": {
         "src/styles/shelf/conditions.stylex.ts": {
@@ -77,7 +77,7 @@
           "source": "fonts.css"
         },
         "src/styles/shelf/themes.ts": {
-          "baseHash": "ff7c59f833af97b54c014220e36e653239ff2efb15912b0b3cad3223598ca5f5",
+          "baseHash": "fc004754be942259fd3e60c379889320d6bb0f8e7a29d199fee0cb6e56584eda",
           "source": "themes.ts"
         },
         "src/styles/shelf/tokens.stylex.ts": {
@@ -85,16 +85,16 @@
           "source": "tokens.stylex.ts"
         }
       },
-      "installedAt": "2026-10-03T10:46:24.817Z",
+      "installedAt": "2026-12-30T13:46:46.281Z",
       "path": "foundations",
       "registry": "../../registry",
-      "revision": "403f780ae7d4b968fcab1a19dada3e01a88ef47934fa759de38494d7e31a0f1e",
+      "revision": "126ee0b8327c56782deb16aa7ec556f47b2dae16401c32cce8b2a0caefc4361b",
       "shelfDependencies": [],
       "type": "foundation"
     },
     "icons": {
       "dependencies": {
-        "lucide-react": "^1.52.0"
+        "lucide-react": "^1.97.0"
       },
       "files": {
         "src/components/ui/icons.tsx": {
@@ -102,17 +102,17 @@
           "source": "icons.tsx"
         }
       },
-      "installedAt": "2026-10-04T14:14:16.334Z",
+      "installedAt": "2026-12-30T13:45:18.891Z",
       "path": "components/icons",
       "registry": "../../registry",
-      "revision": "d21157f8ec040f685290917af411043236e07bbc19bc0cc24ea2d595c95ef3e0",
+      "revision": "80848e7d5794f755f59a62755104b43591b5524d09b1540eba650fadb35a13ab",
       "shelfDependencies": [],
       "type": "component"
     },
     "input": {
       "dependencies": {
-        "@base-ui/react": "^1.8.0",
-        "@stylexjs/stylex": "^0.19.1"
+        "@base-ui/react": "^1.10.0",
+        "@stylexjs/stylex": "^0.19.2"
       },
       "files": {
         "src/components/ui/input.tsx": {
@@ -120,10 +120,10 @@
           "source": "input.tsx"
         }
       },
-      "installedAt": "2026-09-28T13:11:53.200Z",
+      "installedAt": "2026-12-30T13:45:18.891Z",
       "path": "components/input",
       "registry": "../../registry",
-      "revision": "1b95edd2aae7ce5ab2f917a8b80e77d02cd7a442e0f0532f3c8c37759692201e",
+      "revision": "5a60bc15ae90068574dc8b6e1f760990e8e35b20a56bb32040dcf6e5f34a97f4",
       "shelfDependencies": [
         "foundations",
         "utils"
@@ -132,8 +132,8 @@
     },
     "select": {
       "dependencies": {
-        "@base-ui/react": "^1.8.0",
-        "@stylexjs/stylex": "^0.19.1"
+        "@base-ui/react": "^1.10.0",
+        "@stylexjs/stylex": "^0.19.2"
       },
       "files": {
         "src/components/ui/select.tsx": {
@@ -141,10 +141,10 @@
           "source": "select.tsx"
         }
       },
-      "installedAt": "2026-09-28T13:59:09.119Z",
+      "installedAt": "2026-12-30T13:45:18.891Z",
       "path": "components/select",
       "registry": "../../registry",
-      "revision": "50a80cde9ce3a8bb8384c0142f683789a4a16c20c4f94dde5939ef29a6f103e1",
+      "revision": "89e3a344fffeb22a1d516e7fa536b31f9eec3140ce260a97be379e5ac10021aa",
       "shelfDependencies": [
         "foundations",
         "icons",
@@ -154,7 +154,7 @@
     },
     "skeleton": {
       "dependencies": {
-        "@stylexjs/stylex": "^0.19.1"
+        "@stylexjs/stylex": "^0.19.2"
       },
       "files": {
         "src/components/ui/skeleton.tsx": {
@@ -162,10 +162,10 @@
           "source": "skeleton.tsx"
         }
       },
-      "installedAt": "2026-09-28T13:00:19.056Z",
+      "installedAt": "2026-12-30T13:45:18.891Z",
       "path": "components/skeleton",
       "registry": "../../registry",
-      "revision": "7afdac9fd155d48a69d7d335e8462d2d52e5b98e7690bfec004ac46ccf19febc",
+      "revision": "77cbb2fc2a470de4d8878761a38b362ada86592234828ec23af7f9acdc8eea42",
       "shelfDependencies": [
         "foundations",
         "utils"
@@ -174,7 +174,7 @@
     },
     "table": {
       "dependencies": {
-        "@stylexjs/stylex": "^0.19.1"
+        "@stylexjs/stylex": "^0.19.2"
       },
       "files": {
         "src/components/ui/table.tsx": {
@@ -182,10 +182,10 @@
           "source": "table.tsx"
         }
       },
-      "installedAt": "2026-09-28T13:00:19.056Z",
+      "installedAt": "2026-12-30T13:45:18.891Z",
       "path": "components/table",
       "registry": "../../registry",
-      "revision": "e75bd7500cb6876acb1ce65ae610c0a2e2ff5434cd924c4cad04d489dbd536f3",
+      "revision": "f7f125817a83ad936ee2ad28f4908615b37e0eb2aed41a79ef5a3ac7eef6a714",
       "shelfDependencies": [
         "foundations",
         "utils"
@@ -194,8 +194,8 @@
     },
     "tabs": {
       "dependencies": {
-        "@base-ui/react": "^1.8.0",
-        "@stylexjs/stylex": "^0.19.1"
+        "@base-ui/react": "^1.10.0",
+        "@stylexjs/stylex": "^0.19.2"
       },
       "files": {
         "src/components/ui/tabs.tsx": {
@@ -203,10 +203,10 @@
           "source": "tabs.tsx"
         }
       },
-      "installedAt": "2026-09-28T13:00:19.056Z",
+      "installedAt": "2026-12-30T13:45:18.891Z",
       "path": "components/tabs",
       "registry": "../../registry",
-      "revision": "7ae6042f2af869d76614c27a15e567fa4ed58757fd3307cb73b526e67397de45",
+      "revision": "8fc8f850c8caae9e5aa113fd751abd7d9289e10489b8f99d2a5c7ecac9f36ea2",
       "shelfDependencies": [
         "foundations",
         "utils"
@@ -215,8 +215,8 @@
     },
     "toggle": {
       "dependencies": {
-        "@base-ui/react": "^1.8.0",
-        "@stylexjs/stylex": "^0.19.1"
+        "@base-ui/react": "^1.10.0",
+        "@stylexjs/stylex": "^0.19.2"
       },
       "files": {
         "src/components/ui/toggle.tsx": {
@@ -224,10 +224,10 @@
           "source": "toggle.tsx"
         }
       },
-      "installedAt": "2026-09-28T13:11:53.200Z",
+      "installedAt": "2026-12-30T13:45:18.891Z",
       "path": "components/toggle",
       "registry": "../../registry",
-      "revision": "e9a0c7ecf5968a8677a2ad6cd2587b85f4755ab303af2b4acbcc5fd2ca1c23a2",
+      "revision": "2ddfd4b70c96d076d312e0083518650ebbb92dc288ae1cfb499186089749b831",
       "shelfDependencies": [
         "foundations",
         "utils"
@@ -236,8 +236,8 @@
     },
     "toggle-group": {
       "dependencies": {
-        "@base-ui/react": "^1.8.0",
-        "@stylexjs/stylex": "^0.19.1"
+        "@base-ui/react": "^1.10.0",
+        "@stylexjs/stylex": "^0.19.2"
       },
       "files": {
         "src/components/ui/toggle-group.tsx": {
@@ -245,10 +245,10 @@
           "source": "toggle-group.tsx"
         }
       },
-      "installedAt": "2026-09-28T13:00:19.056Z",
+      "installedAt": "2026-12-30T13:45:18.891Z",
       "path": "components/toggle-group",
       "registry": "../../registry",
-      "revision": "8722cc7ddc17ed92f27d02bfe2cf59e28faf3e1d60fcc95e4eb409bd06f6ccca",
+      "revision": "dae3b3de8d567a060f2d61bbd702c4566a43c9d3bd24dc69b3755e02b000d7f7",
       "shelfDependencies": [
         "foundations",
         "utils"
@@ -257,8 +257,8 @@
     },
     "tooltip": {
       "dependencies": {
-        "@base-ui/react": "^1.8.0",
-        "@stylexjs/stylex": "^0.19.1"
+        "@base-ui/react": "^1.10.0",
+        "@stylexjs/stylex": "^0.19.2"
       },
       "files": {
         "src/components/ui/tooltip.tsx": {
@@ -266,10 +266,10 @@
           "source": "tooltip.tsx"
         }
       },
-      "installedAt": "2026-09-28T13:00:19.056Z",
+      "installedAt": "2026-12-30T13:45:18.891Z",
       "path": "components/tooltip",
       "registry": "../../registry",
-      "revision": "196b55341ca9ba159be8f32b888c5b0806e800dde13ff5cf0653e1de26b2f4c9",
+      "revision": "ecdefa8df26490cd6422730985c3a2d36f5080ed8e60b4ef139fc6fe89412700",
       "shelfDependencies": [
         "foundations",
         "utils"
@@ -278,7 +278,7 @@
     },
     "typography": {
       "dependencies": {
-        "@stylexjs/stylex": "^0.19.1"
+        "@stylexjs/stylex": "^0.19.2"
       },
       "files": {
         "src/components/ui/typography.tsx": {
@@ -286,10 +286,10 @@
           "source": "typography.tsx"
         }
       },
-      "installedAt": "2026-09-28T13:00:19.056Z",
+      "installedAt": "2026-12-30T13:45:18.891Z",
       "path": "components/typography",
       "registry": "../../registry",
-      "revision": "fe7887910d4c8144177461d24515a4abcfe029b122016815fe3b65b0666241e0",
+      "revision": "5bf738e767a618285041b8021c87266be8c59a68dc7db23f62db747139980d31",
       "shelfDependencies": [
         "foundations",
         "utils"
@@ -298,22 +298,22 @@
     },
     "usage-explorer": {
       "dependencies": {
-        "@base-ui/react": "^1.8.0",
-        "@stylexjs/stylex": "^0.19.1",
+        "@base-ui/react": "^1.10.0",
+        "@stylexjs/stylex": "^0.19.2",
         "@types/d3-force": "^3.0.10",
         "@types/d3-hierarchy": "^3.1.7",
         "@types/d3-sankey": "^0.12.5",
         "@types/d3-scale": "^4.0.9",
         "@types/d3-shape": "^3.2.0",
-        "d3-force": "^3.0.0",
-        "d3-hierarchy": "^3.1.2",
+        "d3-force": "^3.0.1",
+        "d3-hierarchy": "^3.1.3",
         "d3-sankey": "^0.12.3",
-        "d3-scale": "^4.0.2",
-        "d3-shape": "^3.2.0"
+        "d3-scale": "^4.0.3",
+        "d3-shape": "^3.2.1"
       },
       "files": {
         "src/components/blocks/usage-drift.tsx": {
-          "baseHash": "0d38f807e834d0054e5abf766adf72b6010ad8e480789379386be6dcffac71cb",
+          "baseHash": "daa13452ed4d6ffbc77de4eaf9d98c6121eaec0905cb3a93cbbd5886bd0e4e1c",
           "source": "usage-drift.tsx"
         },
         "src/components/blocks/usage-explorer.tsx": {
@@ -345,10 +345,10 @@
           "source": "usage-tooltip.tsx"
         }
       },
-      "installedAt": "2026-10-03T22:34:21.123Z",
+      "installedAt": "2026-12-30T13:54:00.384Z",
       "path": "blocks/usage-explorer",
       "registry": "../../registry",
-      "revision": "6e2881fbf2e6e60d7adb6d85ebc009a109fa030565737b8807a1b43725784a74",
+      "revision": "bb02bec1e71e9f91cc60fc2983a0d53f667f55f1c84f145ec53d9d9a0ad404a7",
       "shelfDependencies": [
         "button",
         "foundations",
@@ -362,18 +362,18 @@
     },
     "utils": {
       "dependencies": {
-        "@stylexjs/stylex": "^0.19.1"
+        "@stylexjs/stylex": "^0.19.2"
       },
       "files": {
         "src/lib/shelf/utils.ts": {
-          "baseHash": "4bb9c0753c54c9bab04d418ee02365a3f2441afe2e3cdcf82432aacf3fe1be36",
+          "baseHash": "6cac592e15255fc3285dcd950fae72dc54cc3055a9a72345a832df239e1240dd",
           "source": "utils.ts"
         }
       },
-      "installedAt": "2026-09-28T13:00:19.056Z",
+      "installedAt": "2026-12-30T13:46:15.040Z",
       "path": "lib",
       "registry": "../../registry",
-      "revision": "94fd4082ca5a351bdb14336497347dcc0a227c48331cf9f69911ef20705ae625",
+      "revision": "6b2d241fb7cb209e48c925d672526c794ba71b565c2485371beeaee01492a0a0",
       "shelfDependencies": [],
       "type": "lib"
     }

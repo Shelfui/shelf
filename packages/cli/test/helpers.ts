@@ -18,7 +18,7 @@ const created: string[] = [];
 
 /**
  * Temp directories live inside the repo (under the ignored `.tmp/`) so tools
- * such as tsc, oxlint, and vite resolve from the repo's node_modules.
+ * such as bun check, bun lint, and vite resolve from the repo's node_modules.
  */
 export async function tempDir(prefix: string, { outsideRepo = false } = {}): Promise<string> {
   const root = outsideRepo ? tmpdir() : TEMP_ROOT;

@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useState } from "react";
+import { createContext, useContext, useEffect, useEffectEvent, useState } from "react";
 import type { InstalledItem, UsageGraph } from "../../../packages/cli/src/core/usage/types";
 import type { VerifyReport } from "../../../scripts/verify/types";
 
@@ -132,9 +132,10 @@ export function useRegistry(): Registry {
 
 export function useAsync<T>(load: () => Promise<T>, key: string) {
   const [state, setState] = useState<{ key: string; value?: T; error?: Error }>({ key });
+  const loadLatest = useEffectEvent(load);
   useEffect(() => {
     let active = true;
-    load().then(
+    loadLatest().then(
       (value) => active && setState({ key, value }),
       (error: unknown) =>
         active &&
@@ -143,8 +144,6 @@ export function useAsync<T>(load: () => Promise<T>, key: string) {
     return () => {
       active = false;
     };
-    // `key` identifies the request; `load` is recreated on every render.
-    // oxlint-disable-next-line react/exhaustive-deps
   }, [key]);
   return state.key === key ? state : { key };
 }

@@ -107,9 +107,8 @@ const REPOS = `- run: bunx shelf usage --github acme --registry registry --json 
   env:
     GH_TOKEN: \${{ secrets.SHELF_USAGE_TOKEN }}`;
 
-const FORMAT = `{
-  "ignorePatterns": [".shelf/**", "src/components/ui/**", "src/components/blocks/**"]
-}`;
+const FORMAT = `[fmt]
+ignorePatterns = [".shelf/**", "src/components/ui/**", "src/components/blocks/**"]`;
 
 const PRIVATE = `{
   "registry": {
@@ -339,7 +338,7 @@ export default function Registry() {
           rewrites them makes every item look changed. Exclude installed paths from your formatter,
           or accept the reformatted files as your own changes.
         </Prose>
-        <CodeBlock code={FORMAT} lang="json" title=".oxfmtrc.json" />
+        <CodeBlock code={FORMAT} lang="toml" title="bunfig.toml" />
       </Section>
 
       <Section title="Private registries">

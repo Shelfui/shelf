@@ -65,11 +65,11 @@ export const PicksADate = meta.story({
     await userEvent.click(trigger);
     await waitFor(() =>
       expect(
-        screen.getByRole("button", { name: "Thursday, January 15th, 2026, selected" }),
+        screen.getByRole("button", { name: /Thursday, January 15th, 2026, selected/ }),
       ).toHaveFocus(),
     );
 
-    await userEvent.click(screen.getByRole("button", { name: "Tuesday, January 20th, 2026" }));
+    await userEvent.click(screen.getByRole("button", { name: /Tuesday, January 20th, 2026/ }));
     await closed();
 
     await expect(trigger).toHaveTextContent(format(new Date(2026, 0, 20)));
@@ -99,7 +99,7 @@ export const Escape = meta.story({
 export const Disabled = meta.story({
   render: () => <DatePicker aria-label="Due date" disabled />,
   play: async ({ canvas }) => {
-    await expect(canvas.getByRole("button", { name: "Due date" })).toBeDisabled();
+    await expect(canvas.getByRole("button", { name: /Due date/ })).toBeDisabled();
   },
 });
 
@@ -112,7 +112,7 @@ export const Range = meta.story({
     />
   ),
   play: async ({ canvas }) => {
-    const trigger = canvas.getByRole("button", { name: "Stay" });
+    const trigger = canvas.getByRole("button", { name: /Stay/ });
     const range = (from: Date, to: Date) => `${format(from)} – ${format(to)}`;
 
     await expect(trigger).toHaveTextContent(range(new Date(2026, 0, 5), new Date(2026, 0, 8)));
@@ -120,11 +120,11 @@ export const Range = meta.story({
     await userEvent.click(trigger);
     await screen.findByRole("dialog", { name: "Choose a date range" });
 
-    await userEvent.click(screen.getByRole("button", { name: "Monday, January 12th, 2026" }));
+    await userEvent.click(screen.getByRole("button", { name: /Monday, January 12th, 2026/ }));
     await expect(screen.getByRole("dialog")).toBeVisible();
     await expect(trigger).toHaveTextContent(format(new Date(2026, 0, 12)));
 
-    await userEvent.click(screen.getByRole("button", { name: "Tuesday, February 3rd, 2026" }));
+    await userEvent.click(screen.getByRole("button", { name: /Tuesday, February 3rd, 2026/ }));
     await closed();
 
     await expect(trigger).toHaveTextContent(range(new Date(2026, 0, 12), new Date(2026, 1, 3)));

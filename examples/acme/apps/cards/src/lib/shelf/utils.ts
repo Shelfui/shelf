@@ -2,9 +2,9 @@ import type * as stylex from "@stylexjs/stylex";
 
 /**
  * A part's props, with StyleX overrides in `style` applied after the part's own styles.
- * `className` and inline `style` are not accepted: pass `stylex.create` styles, or edit the part.
+ * `className` and inline `style` are not accepted: pass `stylex.create` styles, a marker, or edit the part.
  */
-export type Styled<Props> = Omit<Props, "className" | "style"> & { style?: stylex.StaticStyles };
+export type Styled<Props> = Omit<Props, "className" | "style"> & { style?: stylex.StyleXStyles };
 
 /** The placement props of a Base UI positioner, for parts that render one internally. */
 export type Placement<PositionerProps extends PlacementKeys> = Pick<

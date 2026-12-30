@@ -18,6 +18,7 @@ const LANGUAGES: Partial<Record<string, Language>> = {
   css: "css",
   json: "json",
   yaml: "yaml",
+  toml: "toml",
   tsx: "tsx",
   ts: "tsx",
   js: "tsx",

@@ -104,7 +104,7 @@ export function Heatmap({
  */
 function levelFill(color: string, level: number): string {
   if (level === HEATMAP_LEVELS - 1) {
-    return `color-mix(in oklab, ${color} 82%, ${colors.foreground})`;
+    return `color-mix(in oklab, ${color} 55%, ${colors.foreground})`;
   }
   return `color-mix(in oklab, ${color} ${LEVEL_STRENGTH[level]}%, transparent)`;
 }

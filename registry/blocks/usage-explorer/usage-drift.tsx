@@ -58,7 +58,7 @@ export function ItemBars({ rows, focus, pinned, onHover, onPin }: ChartProps) {
               <button
                 type="button"
                 aria-pressed={sameFocus(pinned, self)}
-                aria-label={`${bar.item}: in ${bar.total} project${bar.total === 1 ? "" : "s"}; ${parts}`}
+                aria-label={`${bar.item} ${bar.total}: in ${bar.total} project${bar.total === 1 ? "" : "s"}; ${parts}`}
                 onPointerEnter={() => onHover(self)}
                 onPointerLeave={() => onHover(null)}
                 onFocus={() => onHover(self)}
@@ -70,7 +70,7 @@ export function ItemBars({ rows, focus, pinned, onHover, onPin }: ChartProps) {
                   sameFocus(pinned, self) && styles.barPinned,
                 )}
               >
-                <span {...stylex.props(styles.barLabel)}>{bar.item}</span>
+                <span {...stylex.props(styles.barLabel)}>{bar.item} </span>
                 <span
                   {...stylex.props(styles.track, focus && !sameFocus(focus, self) && styles.dimmed)}
                 >
@@ -123,7 +123,10 @@ export function Beeswarm({
 }: ChartProps) {
   const [ref, width] = useWidth<HTMLDivElement>(560);
   const [axis, setAxis] = useState<Axis>("revisions");
-  const behind = rows.filter((row) => row.state !== "package" && (row.revisionsBehind ?? 0) > 0);
+  const behind = useMemo(
+    () => rows.filter((row) => row.state !== "package" && (row.revisionsBehind ?? 0) > 0),
+    [rows],
+  );
 
   const { dots, ticks } = useMemo(() => {
     const value = (row: Install) =>
@@ -157,9 +160,7 @@ export function Beeswarm({
           label: axis === "revisions" ? String(tick) : tick === 0 ? "0" : formatAge(tick),
         })),
     };
-    // `behind` is derived from `rows`.
-    // oxlint-disable-next-line react/exhaustive-deps
-  }, [rows, axis, width]);
+  }, [behind, axis, width]);
 
   return (
     <div {...stylex.props(styles.swarm)}>

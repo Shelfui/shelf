@@ -5,39 +5,57 @@ import * as stylex from "@stylexjs/stylex";
  * text and icons on it. Light values are the default; see `themes.ts` for dark.
  */
 export const colors = stylex.defineVars({
-  background: "oklch(1 0 0)",
-  foreground: "oklch(0.145 0.004 265)",
-  card: "oklch(1 0 0)",
-  cardForeground: "oklch(0.145 0.004 265)",
-  popover: "oklch(1 0 0)",
-  popoverForeground: "oklch(0.145 0.004 265)",
-  primary: "oklch(0.205 0.005 265)",
-  primaryForeground: "oklch(0.985 0.002 265)",
-  secondary: "oklch(0.967 0.003 265)",
-  secondaryForeground: "oklch(0.205 0.005 265)",
-  muted: "oklch(0.967 0.003 265)",
+  background: "#ffffff",
+  foreground: "#0a0a0a",
+  card: "#fafafa",
+  cardForeground: "#0a0a0a",
+  popover: "#ffffff",
+  popoverForeground: "#0a0a0a",
+  primary: "#171717",
+  primaryForeground: "#ffffff",
+  secondary: "#f2f2f2",
+  secondaryForeground: "#0a0a0a",
+  muted: "#f2f2f2",
   /** 4.5:1 against `background`, `card`, and `muted`. */
-  mutedForeground: "oklch(0.51 0.008 265)",
-  accent: "oklch(0.967 0.003 265)",
-  accentForeground: "oklch(0.205 0.005 265)",
+  mutedForeground: "#666666",
+  accent: "#ebebeb",
+  accentForeground: "#0a0a0a",
   destructive: "oklch(0.577 0.245 27.3)",
-  destructiveForeground: "oklch(0.985 0.002 265)",
+  destructiveForeground: "#ffffff",
   /** Filled destructive controls; darker than `destructive` to keep 4.5:1 text contrast. */
   destructiveSurface: "oklch(0.53 0.22 27.3)",
   /** Error messages; 4.5:1 against both `background` and `card`. */
   destructiveText: "oklch(0.5 0.2 27.3)",
-  border: "oklch(0.922 0.004 265)",
-  input: "oklch(0.922 0.004 265)",
-  ring: "oklch(0.708 0.006 265)",
+  border: "#eaeaea",
+  input: "#e0e0e0",
+  ring: "#8f8f8f",
   /** Covers the page behind modal surfaces such as dialogs. */
-  overlay: "oklch(0 0 0 / 40%)",
+  overlay: "rgb(0 0 0 / 40%)",
+  /**
+   * Data series, in order, from strongest to faintest. Monochrome by default: tell series apart
+   * with the `pattern` prop (solid, hatch, dots), or override these for a colored palette.
+   */
+  chart1: "oklch(0.2 0 0)",
+  chart2: "oklch(0.42 0 0)",
+  chart3: "oklch(0.58 0 0)",
+  chart4: "oklch(0.7 0 0)",
+  chart5: "oklch(0.8 0 0)",
+  chart6: "oklch(0.88 0 0)",
+  /** Gridlines behind a chart. Quieter than `border`, still 1.5:1 against `background`. */
+  chartGrid: "#d4d4d4",
+  /** The band or line that follows the pointer across a chart. */
+  chartCursor: "rgb(0 0 0 / 5%)",
 });
 
-/** Load the typefaces with `fonts.css`. */
+/**
+ * Typefaces. `fonts.css` loads the defaults. To use your own, define `--font-sans` and
+ * `--font-mono` (with next/font: `variable: "--font-sans"`), or edit these two values.
+ */
 export const typography = stylex.defineVars({
-  fontFamily: '"Geist Variable", ui-sans-serif, system-ui, sans-serif',
+  fontFamily: 'var(--font-sans, "Geist Variable"), ui-sans-serif, system-ui, sans-serif',
   /** Code, keyboard keys, and one-time codes. */
-  fontFamilyMono: '"Geist Mono Variable", ui-monospace, SFMono-Regular, Menlo, monospace',
+  fontFamilyMono:
+    'var(--font-mono, "Geist Mono Variable"), ui-monospace, SFMono-Regular, Menlo, monospace',
   fontSizeXs: "0.75rem",
   lineHeightXs: "1rem",
   fontSizeSm: "0.875rem",
@@ -66,17 +84,17 @@ export const spacing = stylex.defineVars({
 /** `sm` for small parts such as checkboxes and menu items, `md` for controls, `lg` for surfaces. */
 export const radius = stylex.defineVars({
   none: "0",
-  sm: "0.375rem",
-  md: "0.5rem",
-  lg: "0.75rem",
+  sm: "0.25rem",
+  md: "0.375rem",
+  lg: "0.625rem",
   full: "9999px",
 });
 
 export const elevation = stylex.defineVars({
   none: "none",
-  xs: "0 1px 2px 0 rgb(0 0 0 / 0.05)",
-  sm: "0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)",
-  lg: "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
+  xs: "0 1px 1px 0 rgb(0 0 0 / 0.04)",
+  sm: "0 1px 2px 0 rgb(0 0 0 / 0.06), 0 1px 1px -1px rgb(0 0 0 / 0.04)",
+  lg: "0 8px 24px -6px rgb(0 0 0 / 0.16), 0 2px 6px -2px rgb(0 0 0 / 0.08)",
 });
 
 export const motion = stylex.defineVars({

@@ -14,15 +14,15 @@
     }
   ],
   "dependencies": {
-    "@stylexjs/stylex": "^0.19.1",
-    "@tiptap/core": "^3.32.1",
-    "@tiptap/extension-document": "^3.32.1",
-    "@tiptap/extension-hard-break": "^3.32.1",
-    "@tiptap/extension-paragraph": "^3.32.1",
-    "@tiptap/extension-text": "^3.32.1",
-    "@tiptap/extensions": "^3.32.1",
-    "@tiptap/pm": "^3.32.1",
-    "@tiptap/react": "^3.32.1"
+    "@stylexjs/stylex": "^0.19.2",
+    "@tiptap/core": "^3.35.3",
+    "@tiptap/extension-document": "^3.35.3",
+    "@tiptap/extension-hard-break": "^3.35.3",
+    "@tiptap/extension-paragraph": "^3.35.3",
+    "@tiptap/extension-text": "^3.35.3",
+    "@tiptap/extensions": "^3.35.3",
+    "@tiptap/pm": "^3.35.3",
+    "@tiptap/react": "^3.35.3"
   },
   "shelfDependencies": [
     "attachment",

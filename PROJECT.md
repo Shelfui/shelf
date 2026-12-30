@@ -274,7 +274,7 @@ Avoid type-level frameworks and unnecessary generic abstractions.
 
 ## Tooling
 
-Bun.
+Bun 1.5.
 
 Use Bun for:
 
@@ -283,6 +283,9 @@ Use Bun for:
 - scripts
 - CLI execution
 - tests where practical
+- lint (`bun lint`)
+- format (`bun fmt`)
+- typecheck (`bun check`)
 
 Typical commands:
 
@@ -291,6 +294,9 @@ bun install
 bun run dev
 bun run check
 bun test
+bun lint
+bun fmt
+bun check
 ```
 
 Do not introduce another package manager.
@@ -1008,7 +1014,7 @@ validates only what Shelf controls:
 
 It does not run TypeScript, lint, formatting, tests, Storybook, or the build. Those belong to the consuming project, and installed components are normal source that the project's own tools already cover. A project puts `shelf check` next to them in its own script.
 
-The Shelf repo validates its registry the same way: `bun run check` runs TypeScript, lint, format, tests, and Storybook with interaction and accessibility tests.
+The Shelf repo validates its registry the same way: `bun run check` runs `bun check`, `bun lint`, `bun fmt --check`, tests, and Storybook with interaction and accessibility tests.
 
 Future:
 

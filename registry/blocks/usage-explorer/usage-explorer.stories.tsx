@@ -177,7 +177,7 @@ export const Drift = meta.story({
     await expect(canvas.getByRole("tab", { name: "Drift", selected: true })).toBeVisible();
 
     const bars = canvas.getByRole("list", { name: "Installs per item" });
-    const button = within(bars).getByRole("button", { name: /^button: in 7 projects/ });
+    const button = within(bars).getByRole("button", { name: /^button 7: in 7 projects/ });
     await userEvent.click(button);
     await expect(button).toHaveAttribute("aria-pressed", "true");
 

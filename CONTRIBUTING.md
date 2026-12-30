@@ -4,7 +4,7 @@ Read [`PROJECT.md`](PROJECT.md) for the architecture and [`AGENTS.md`](AGENTS.md
 
 ## Setup
 
-Shelf uses [Bun](https://bun.sh) only.
+Shelf uses [Bun](https://bun.sh) 1.5 only. The version is pinned in `.bun-version`. Lint, format, and typecheck are `bun lint`, `bun fmt`, and `bun check`. Their config lives in `bunfig.toml`.
 
 ```bash
 bun install

@@ -1,3 +1,107 @@
 [test]
 root = "packages"
 preload = ["./packages/cli/test/cleanup-preload.ts"]
+
+[lint]
+typeAware = true
+denyWarnings = true
+disableNestedConfig = true
+plugins = [{ name = "stylex", specifier = "@stylexjs/eslint-plugin" }]
+ignorePatterns = [
+  "**/node_modules/**",
+  "**/dist/**",
+  "**/storybook-static/**",
+  "**/.tmp/**",
+  "apps/**",
+  "examples/**",
+]
+
+[lint.categories]
+correctness = "error"
+suspicious = "error"
+
+[lint.rules]
+"jsx-a11y/*" = "off"
+"promise/*" = "off"
+"n/*" = "off"
+"bun/*" = "off"
+"bun:test/*" = "off"
+"vitest/*" = "off"
+"import/no-unassigned-import" = ["error", { allow = ["**/*.css"] }]
+"react/react-in-jsx-scope" = "off"
+"react/rules-of-hooks" = "error"
+"react/exhaustive-deps" = "error"
+"typescript/no-floating-promises" = "error"
+"typescript/no-misused-promises" = "error"
+"typescript/await-thenable" = "error"
+"typescript/no-shadow" = "off"
+"typescript/no-unsafe-argument" = "off"
+"typescript/no-unsafe-assignment" = "off"
+"typescript/no-unsafe-call" = "off"
+"typescript/no-unsafe-member-access" = "off"
+"typescript/no-unsafe-return" = "off"
+"typescript/require-await" = "off"
+"typescript/unbound-method" = "off"
+"stylex/valid-styles" = "error"
+"stylex/valid-shorthands" = "error"
+"stylex/no-unused" = "error"
+"stylex/no-conflicting-props" = "error"
+"stylex/enforce-extension" = "error"
+"stylex/no-legacy-contextual-styles" = "error"
+"stylex/no-lookahead-selectors" = "error"
+"stylex/no-nonstandard-styles" = "error"
+"stylex/sort-keys" = "error"
+"no-restricted-imports" = [
+  "error",
+  { paths = [
+    { name = "lucide-react", message = "Import icons from the Shelf icons item (components/icons/icons.tsx) so users can swap the icon library in one file." },
+    { name = "recharts", message = "Import chart parts from the Shelf chart items (components/chart*), so a Recharts change is fixed in one file you own." },
+  ] },
+]
+
+[[lint.overrides]]
+files = ["registry/components/icons/icons.tsx"]
+rules = { "no-restricted-imports" = "off" }
+
+[[lint.overrides]]
+files = ["registry/components/chart*/*.tsx", "registry/components/sparkline/*.tsx"]
+rules = { "no-restricted-imports" = [
+  "error",
+  { paths = [
+    { name = "lucide-react", message = "Import icons from the Shelf icons item (components/icons/icons.tsx) so users can swap the icon library in one file." },
+  ] },
+] }
+
+[[lint.overrides]]
+files = ["registry/**/*.stories.tsx"]
+rules = { "no-restricted-imports" = [
+  "error",
+  { paths = [
+    { name = "lucide-react", message = "Import icons from the Shelf icons item (components/icons/icons.tsx) so users can swap the icon library in one file." },
+    { name = "recharts", message = "Import chart parts from the Shelf chart items (components/chart*), so a Recharts change is fixed in one file you own." },
+  ] },
+] }
+
+[fmt]
+printWidth = 100
+tabWidth = 2
+useTabs = false
+semi = true
+singleQuote = false
+trailingComma = "all"
+endOfLine = "lf"
+ignorePatterns = [
+  "**/node_modules/**",
+  "**/dist/**",
+  "**/storybook-static/**",
+  "**/.tmp/**",
+  "bun.lock",
+  "**/*.md",
+  "apps/*/.shelf/**",
+  "apps/web/.next/**",
+  "apps/*/src/components/ui/**",
+  "apps/*/src/components/blocks/**",
+  "examples/**/.shelf/**",
+  "examples/**/src/components/ui/**",
+  "apps/web/src/demos/**/*.json",
+]

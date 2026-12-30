@@ -66,7 +66,7 @@ function suppressTransitions(): void {
   requestAnimationFrame(() =>
     requestAnimationFrame(() => {
       // Resolve the new colors while transitions are still off.
-      void getComputedStyle(document.body).opacity;
+      document.body.getBoundingClientRect();
       style.remove();
     }),
   );

@@ -11,7 +11,7 @@
     }
   ],
   "dependencies": {
-    "@stylexjs/stylex": "^0.19.1"
+    "@stylexjs/stylex": "^0.19.2"
   },
   "shelfDependencies": ["button", "copy-button", "foundations", "icons", "tooltip", "utils"]
 }

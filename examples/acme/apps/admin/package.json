@@ -4,6 +4,6 @@
   "type": "module",
   "dependencies": {
     "@acme/ui": "workspace:*",
-    "react": "19.3.0"
+    "react": "19.3.1"
   }
 }

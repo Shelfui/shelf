@@ -16,14 +16,7 @@ import { type Styled, isAriaTrue } from "../../lib/shelf/utils";
 
 export type ButtonVariant = "default" | "outline" | "secondary" | "ghost" | "destructive" | "link";
 export type ButtonSize =
-  | "xs"
-  | "sm"
-  | "default"
-  | "lg"
-  | "icon-xs"
-  | "icon-sm"
-  | "icon"
-  | "icon-lg";
+  "xs" | "sm" | "default" | "lg" | "icon-xs" | "icon-sm" | "icon" | "icon-lg";
 
 export interface ButtonProps extends Styled<React.ComponentProps<typeof BaseButton>> {
   variant?: ButtonVariant;
@@ -73,6 +66,11 @@ export function buttonStyles(variant: ButtonVariant = "default", size: ButtonSiz
 
 const styles = stylex.create({
   base: {
+    // Set by position and read only by the ButtonGroup values below, so a group's outer corners stay round.
+    "--button-group-divider": { default: null, ":first-child": "transparent" },
+    "--button-group-end-radius": { default: null, ":last-child": radius.md },
+    "--button-group-overlap": { default: null, ":last-child": 0 },
+    "--button-group-start-radius": { default: null, ":first-child": radius.md },
     fontSynthesis: "none",
     margin: 0,
     borderColor: {
@@ -86,6 +84,22 @@ const styles = stylex.create({
     alignItems: "center",
     backgroundClip: "padding-box",
     backgroundColor: "transparent",
+    borderEndEndRadius: {
+      default: null,
+      [stylex.when.ancestor("[data-slot=button-group]")]: "var(--button-group-end-radius, 0)",
+    },
+    borderEndStartRadius: {
+      default: null,
+      [stylex.when.ancestor("[data-slot=button-group]")]: "var(--button-group-start-radius, 0)",
+    },
+    borderStartEndRadius: {
+      default: null,
+      [stylex.when.ancestor("[data-slot=button-group]")]: "var(--button-group-end-radius, 0)",
+    },
+    borderStartStartRadius: {
+      default: null,
+      [stylex.when.ancestor("[data-slot=button-group]")]: "var(--button-group-start-radius, 0)",
+    },
     boxShadow: {
       default: null,
       ":focus-visible": `0 0 0 3px color-mix(in oklab, ${colors.ring} 50%, transparent)`,
@@ -102,7 +116,7 @@ const styles = stylex.create({
     lineHeight: typography.lineHeightSm,
     marginInlineEnd: {
       default: null,
-      [stylex.when.ancestor("[data-slot=button-group]")]: "-1px",
+      [stylex.when.ancestor("[data-slot=button-group]")]: "var(--button-group-overlap, -1px)",
     },
     // Invisible normally; forced-colors mode paints it, so focus stays visible there.
     outlineColor: "transparent",
@@ -155,6 +169,11 @@ const variantStyles = stylex.create({
         [media.hover]: `color-mix(in oklab, ${colors.primary} 90%, transparent)`,
       },
     },
+    borderInlineStartColor: {
+      default: null,
+      [stylex.when.ancestor("[data-slot=button-group]")]:
+        `var(--button-group-divider, color-mix(in oklab, ${colors.primaryForeground} 24%, ${colors.primary}))`,
+    },
     color: colors.primaryForeground,
   },
   outline: {
@@ -184,6 +203,11 @@ const variantStyles = stylex.create({
         default: null,
         [media.hover]: `color-mix(in oklab, ${colors.secondary} 80%, transparent)`,
       },
+    },
+    borderInlineStartColor: {
+      default: null,
+      [stylex.when.ancestor("[data-slot=button-group]")]:
+        `var(--button-group-divider, ${colors.border})`,
     },
     color: colors.secondaryForeground,
   },

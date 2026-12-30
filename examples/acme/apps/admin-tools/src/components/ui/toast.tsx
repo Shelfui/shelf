@@ -69,7 +69,8 @@ const icons: Record<string, ReactNode> = {
 function ToastList() {
   const { toasts } = BaseToast.useToastManager();
 
-  return toasts.map((toast) => {
+  // Oldest first, so each newer toast paints over the ones behind it.
+  return toasts.toReversed().map((toast) => {
     const icon = toast.type ? icons[toast.type] : undefined;
     return (
       <BaseToast.Root
@@ -143,12 +144,12 @@ const styles = stylex.create({
   },
   toast: {
     fontSynthesis: "none",
-    backgroundClip: "padding-box",
-    backgroundColor: colors.popover,
     borderColor: colors.border,
     borderRadius: radius.lg,
     borderStyle: "solid",
     borderWidth: 1,
+    backgroundClip: "padding-box",
+    backgroundColor: colors.popover,
     boxShadow: elevation.lg,
     boxSizing: "border-box",
     color: colors.popoverForeground,
@@ -156,9 +157,6 @@ const styles = stylex.create({
     fontSize: typography.fontSizeSm,
     lineHeight: typography.lineHeightSm,
     position: "absolute",
-    zIndex: "calc(1000 - var(--toast-index))",
-    bottom: 0,
-    right: 0,
     transformOrigin: "bottom center",
     transitionDuration: {
       default: `${motion.durationSlow}, ${motion.durationSlow}, ${motion.durationFast}`,
@@ -167,24 +165,26 @@ const styles = stylex.create({
     transitionProperty: "transform, opacity, height",
     transitionTimingFunction: motion.easingOut,
     userSelect: "none",
+    bottom: 0,
+    right: 0,
     width: "100%",
     // Bridges the gap between fanned-out toasts, so moving between them keeps the stack open.
     "::after": {
       content: "''",
-      height: `calc(${GAP} + 1px)`,
       position: "absolute",
+      height: `calc(${GAP} + 1px)`,
       left: 0,
       top: "100%",
       width: "100%",
     },
   },
   stacked: {
-    height: "var(--toast-frontmost-height, var(--toast-height))",
     transform: `${SWIPE} translateY(calc(var(--toast-swipe-movement-y, 0px) - var(--toast-index) * ${PEEK})) scale(calc(1 - var(--toast-index) * 0.05))`,
+    height: "var(--toast-frontmost-height, var(--toast-height))",
   },
   expanded: {
-    height: "var(--toast-height)",
     transform: `${SWIPE} translateY(calc(var(--toast-swipe-movement-y, 0px) - var(--toast-offset-y) - var(--toast-index) * ${GAP}))`,
+    height: "var(--toast-height)",
   },
   entering: {
     opacity: 0,
@@ -215,9 +215,9 @@ const styles = stylex.create({
   content: {
     padding: spacing["4"],
     gap: spacing["3"],
+    overflow: "hidden",
     alignItems: "flex-start",
     display: "flex",
-    overflow: "hidden",
     transitionDuration: {
       default: motion.durationFast,
       [media.reducedMotion]: "0s",
@@ -228,12 +228,12 @@ const styles = stylex.create({
     opacity: 0,
   },
   icon: {
+    alignItems: "center",
     color: colors.popoverForeground,
     display: "flex",
     flexShrink: 0,
     fontSize: typography.fontSizeBase,
     height: typography.lineHeightSm,
-    alignItems: "center",
   },
   text: {
     gap: spacing["1"],
@@ -244,7 +244,9 @@ const styles = stylex.create({
   },
   title: {
     margin: 0,
+    fontSize: typography.fontSizeSm,
     fontWeight: typography.fontWeightMedium,
+    lineHeight: typography.lineHeightSm,
   },
   error: {
     color: colors.destructiveText,

@@ -11,8 +11,8 @@
     }
   ],
   "dependencies": {
-    "@stylexjs/stylex": "^0.19.1",
-    "shiki": "^4.5.0"
+    "@stylexjs/stylex": "^0.19.2",
+    "shiki": "^4.8.3"
   },
   "shelfDependencies": ["copy-button", "foundations", "utils"]
 }

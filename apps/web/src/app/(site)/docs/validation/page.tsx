@@ -22,7 +22,7 @@ Shelf check
 
 ✓ All checks passed (4 passed, 0 skipped)`;
 
-const SCRIPT = `"check": "shelf check && tsc --noEmit && oxlint && vite build"`;
+const SCRIPT = `"check": "shelf check && bun check && bun lint && bun fmt --check && vite build"`;
 
 export default function Validation() {
   return (

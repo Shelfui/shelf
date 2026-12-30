@@ -13,7 +13,9 @@ const meta = preview.meta({
 const month = new Date(2026, 0);
 const today = new Date(2026, 0, 20);
 
-const day = (name: RegExp | string) => ({ name });
+const day = (name: RegExp | string) => ({
+  name: typeof name === "string" ? new RegExp(name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")) : name,
+});
 const cell = (button: HTMLElement) => button.closest("td")!;
 
 function SingleDate() {

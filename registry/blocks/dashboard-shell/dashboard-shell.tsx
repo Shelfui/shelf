@@ -145,7 +145,6 @@ export function DashboardShell({ page, defaultOpen, style, children }: Dashboard
             <Button
               variant="outline"
               size="sm"
-              aria-label="Search"
               aria-keyshortcuts="Meta+K Control+K"
               style={[styles.searchWide, styles.searchTrigger]}
               onClick={() => setSearching(true)}
@@ -165,7 +164,7 @@ export function DashboardShell({ page, defaultOpen, style, children }: Dashboard
             </Button>
             <DropdownMenu.Root>
               <DropdownMenu.Trigger
-                render={<Button variant="ghost" size="icon-sm" aria-label="Account" />}
+                render={<Button variant="ghost" size="icon-sm" aria-label="AL, Account" />}
               >
                 <Avatar.Root size="sm">
                   <Avatar.Fallback>AL</Avatar.Fallback>

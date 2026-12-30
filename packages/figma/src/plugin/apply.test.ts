@@ -636,6 +636,6 @@ describe("apply", () => {
   test("rejects a library from a newer capture", async () => {
     const { api } = createFakeFigma();
     const newer = Object.assign(library(), { version: IR_VERSION + 1 });
-    expect(apply(api, newer)).rejects.toThrow("Update the Shelf plugin");
+    await expect(apply(api, newer)).rejects.toThrow("Update the Shelf plugin");
   });
 });

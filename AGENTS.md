@@ -12,7 +12,7 @@ The current goal is to prove a small complete workflow, not to implement the ent
 
 Use:
 
-- Bun
+- Bun 1.5
 - React
 - TypeScript
 - Base UI

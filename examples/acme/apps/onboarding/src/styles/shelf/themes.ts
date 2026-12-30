@@ -9,28 +9,36 @@ import { colors } from "./tokens.stylex";
  * it to that element: `<div {...stylex.props(darkTheme)}>…</div>`.
  */
 export const darkTheme = stylex.createTheme(colors, {
-  background: "oklch(0.145 0.004 265)",
-  foreground: "oklch(0.985 0.002 265)",
-  card: "oklch(0.185 0.005 265)",
-  cardForeground: "oklch(0.985 0.002 265)",
-  popover: "oklch(0.205 0.005 265)",
-  popoverForeground: "oklch(0.985 0.002 265)",
-  primary: "oklch(0.922 0.004 265)",
-  primaryForeground: "oklch(0.205 0.005 265)",
-  secondary: "oklch(0.269 0.006 265)",
-  secondaryForeground: "oklch(0.985 0.002 265)",
-  muted: "oklch(0.269 0.006 265)",
-  mutedForeground: "oklch(0.72 0.008 265)",
-  accent: "oklch(0.269 0.006 265)",
-  accentForeground: "oklch(0.985 0.002 265)",
+  background: "#0a0a0a",
+  foreground: "#ededed",
+  card: "#111111",
+  cardForeground: "#ededed",
+  popover: "#171717",
+  popoverForeground: "#ededed",
+  primary: "#ededed",
+  primaryForeground: "#0a0a0a",
+  secondary: "#1f1f1f",
+  secondaryForeground: "#ededed",
+  muted: "#1a1a1a",
+  mutedForeground: "#a1a1a1",
+  accent: "#232323",
+  accentForeground: "#ededed",
   destructive: "oklch(0.704 0.191 22.2)",
-  destructiveForeground: "oklch(0.985 0.002 265)",
+  destructiveForeground: "#ffffff",
   destructiveSurface: "oklch(0.53 0.22 27.3)",
   destructiveText: "oklch(0.704 0.191 22.2)",
-  border: "oklch(1 0 0 / 10%)",
-  input: "oklch(1 0 0 / 15%)",
-  ring: "oklch(0.556 0.008 265)",
-  overlay: "oklch(0 0 0 / 60%)",
+  border: "#262626",
+  input: "#333333",
+  ring: "#707070",
+  overlay: "rgb(0 0 0 / 60%)",
+  chart1: "oklch(0.98 0 0)",
+  chart2: "oklch(0.78 0 0)",
+  chart3: "oklch(0.62 0 0)",
+  chart4: "oklch(0.5 0 0)",
+  chart5: "oklch(0.4 0 0)",
+  chart6: "oklch(0.32 0 0)",
+  chartGrid: "#3a3a3a",
+  chartCursor: "rgb(255 255 255 / 7%)",
 });
 
 export type Theme = "light" | "dark";
@@ -58,7 +66,7 @@ function suppressTransitions(): void {
   requestAnimationFrame(() =>
     requestAnimationFrame(() => {
       // Resolve the new colors while transitions are still off.
-      void getComputedStyle(document.body).opacity;
+      document.body.getBoundingClientRect();
       style.remove();
     }),
   );

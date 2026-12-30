@@ -1,500 +1,500 @@
 {
   "items": {
     "accordion": {
-      "own": 1953,
-      "total": 13149
+      "own": 1997,
+      "total": 13504
     },
     "alert": {
-      "own": 1079,
-      "total": 2799
+      "own": 1135,
+      "total": 2865
     },
     "alert-dialog": {
-      "own": 1882,
-      "total": 24087
+      "own": 1928,
+      "total": 24315
     },
     "analytics-dashboard": {
-      "own": 2262,
-      "total": 124675
+      "own": 2315,
+      "total": 139181
     },
     "approval": {
-      "own": 877,
-      "total": 7924
+      "own": 923,
+      "total": 7732
     },
     "aspect-ratio": {
-      "own": 441,
-      "total": 1371
+      "own": 482,
+      "total": 1417
     },
     "attachment": {
-      "own": 1212,
-      "total": 9637
+      "own": 1264,
+      "total": 9532
     },
     "autocomplete": {
-      "own": 2647,
-      "total": 49648
+      "own": 2693,
+      "total": 50577
     },
     "avatar": {
-      "own": 1586,
-      "total": 7182
+      "own": 1631,
+      "total": 7128
     },
     "badge": {
-      "own": 1041,
-      "total": 2767
+      "own": 1094,
+      "total": 2826
     },
     "breadcrumb": {
-      "own": 1458,
-      "total": 4624
+      "own": 1502,
+      "total": 4770
     },
     "button": {
-      "own": 3033,
-      "total": 7600
+      "own": 3079,
+      "total": 7406
     },
     "button-group": {
-      "own": 374,
-      "total": 1186
+      "own": 404,
+      "total": 1224
     },
     "calendar": {
-      "own": 2604,
-      "total": 29658
+      "own": 2672,
+      "total": 29087
     },
     "card": {
-      "own": 1119,
-      "total": 2838
+      "own": 1170,
+      "total": 2899
     },
     "carousel": {
-      "own": 1948,
-      "total": 17840
+      "own": 1988,
+      "total": 17087
     },
     "chart": {
-      "own": 4337,
-      "total": 88500
+      "own": 4389,
+      "total": 97118
     },
     "chart-area": {
-      "own": 762,
-      "total": 86631
+      "own": 786,
+      "total": 97990
     },
     "chart-bar": {
-      "own": 625,
-      "total": 85138
+      "own": 655,
+      "total": 97745
     },
     "chart-card": {
-      "own": 1450,
-      "total": 115395
+      "own": 1483,
+      "total": 126841
     },
     "chart-funnel": {
-      "own": 1426,
-      "total": 83653
+      "own": 1462,
+      "total": 93872
     },
     "chart-heatmap": {
-      "own": 2378,
-      "total": 4734
+      "own": 2469,
+      "total": 4807
     },
     "chart-line": {
-      "own": 606,
-      "total": 85781
+      "own": 633,
+      "total": 97031
     },
     "chart-pie": {
-      "own": 1444,
-      "total": 86931
+      "own": 1491,
+      "total": 96903
     },
     "chart-radar": {
-      "own": 1059,
-      "total": 83472
+      "own": 1098,
+      "total": 96995
     },
     "chart-radial": {
-      "own": 1058,
-      "total": 85849
+      "own": 1103,
+      "total": 98791
     },
     "chart-sankey": {
-      "own": 1219,
-      "total": 78474
+      "own": 1258,
+      "total": 94283
     },
     "chart-scatter": {
-      "own": 445,
-      "total": 86309
+      "own": 474,
+      "total": 96279
     },
     "chart-treemap": {
-      "own": 1173,
-      "total": 79649
+      "own": 1219,
+      "total": 94890
     },
     "chat": {
-      "own": 2562,
-      "total": 484465
+      "own": 2599,
+      "total": 508442
     },
     "checkbox": {
-      "own": 1425,
-      "total": 11499
+      "own": 1474,
+      "total": 11646
     },
     "checkbox-group": {
-      "own": 474,
-      "total": 6056
+      "own": 502,
+      "total": 5982
     },
     "citation": {
-      "own": 1075,
-      "total": 31448
+      "own": 1113,
+      "total": 31071
     },
     "code-block": {
-      "own": 3789,
-      "total": 305268
+      "own": 3901,
+      "total": 314774
     },
     "collapsible": {
-      "own": 679,
-      "total": 8805
+      "own": 713,
+      "total": 8710
     },
     "color-picker": {
-      "own": 1926,
-      "total": 16956
+      "own": 1984,
+      "total": 17683
     },
     "combobox": {
-      "own": 3257,
-      "total": 52622
+      "own": 3300,
+      "total": 53628
     },
     "command": {
-      "own": 2784,
-      "total": 45156
+      "own": 2836,
+      "total": 45885
     },
     "composer": {
-      "own": 5632,
-      "total": 131857
+      "own": 5774,
+      "total": 132897
     },
     "confirm-dialog": {
-      "own": 723,
-      "total": 28767
+      "own": 751,
+      "total": 29040
     },
     "context-menu": {
-      "own": 544,
-      "total": 53679
+      "own": 569,
+      "total": 52598
     },
     "copy-button": {
-      "own": 569,
-      "total": 9348
+      "own": 598,
+      "total": 9237
     },
     "dashboard-overview": {
-      "own": 2104,
-      "total": 111561
+      "own": 2147,
+      "total": 122629
     },
     "dashboard-shell": {
-      "own": 3186,
-      "total": 90509
+      "own": 3226,
+      "total": 88685
     },
     "data-table": {
-      "own": 3086,
-      "total": 73296
+      "own": 3118,
+      "total": 75345
     },
     "data-table-virtual": {
-      "own": 1962,
-      "total": 47115
+      "own": 2020,
+      "total": 50003
     },
     "date-picker": {
-      "own": 1298,
-      "total": 63489
+      "own": 1391,
+      "total": 63375
     },
     "dialog": {
-      "own": 2090,
-      "total": 27983
+      "own": 2142,
+      "total": 28062
     },
     "drawer": {
-      "own": 2794,
-      "total": 34619
+      "own": 2849,
+      "total": 33977
     },
     "dropdown-menu": {
-      "own": 2655,
-      "total": 52959
+      "own": 2703,
+      "total": 51887
     },
     "dropzone": {
-      "own": 2398,
-      "total": 14777
+      "own": 2445,
+      "total": 14590
     },
     "editor": {
-      "own": 4495,
-      "total": 144905
+      "own": 4534,
+      "total": 145576
     },
     "editor-block-handle": {
-      "own": 1711,
-      "total": 220697
+      "own": 1772,
+      "total": 219636
     },
     "editor-bubble-menu": {
-      "own": 1543,
-      "total": 193126
+      "own": 1585,
+      "total": 192824
     },
     "editor-link-popover": {
-      "own": 1259,
-      "total": 166023
+      "own": 1279,
+      "total": 166714
     },
     "editor-slash-menu": {
-      "own": 2915,
-      "total": 138702
+      "own": 2964,
+      "total": 139293
     },
     "editor-suggestion": {
-      "own": 2548,
-      "total": 87840
+      "own": 2595,
+      "total": 89228
     },
     "empty": {
-      "own": 1431,
-      "total": 3155
+      "own": 1492,
+      "total": 3223
     },
     "field": {
-      "own": 925,
-      "total": 9819
+      "own": 966,
+      "total": 9701
     },
     "fieldset": {
-      "own": 754,
-      "total": 4575
+      "own": 801,
+      "total": 4495
     },
     "form": {
-      "own": 448,
-      "total": 4552
+      "own": 487,
+      "total": 4409
     },
     "foundations": {
-      "own": 3353,
-      "total": 3338
+      "own": 3806,
+      "total": 3792
     },
     "hover-card": {
-      "own": 1701,
-      "total": 31372
+      "own": 1747,
+      "total": 31076
     },
     "icons": {
-      "own": 1473,
-      "total": 7711
+      "own": 1479,
+      "total": 7613
     },
     "input": {
-      "own": 1305,
-      "total": 6729
+      "own": 1352,
+      "total": 6588
     },
     "input-group": {
-      "own": 1534,
-      "total": 6988
+      "own": 1581,
+      "total": 6857
     },
     "input-otp": {
-      "own": 1328,
-      "total": 11028
+      "own": 1374,
+      "total": 11202
     },
     "invoices-table": {
-      "own": 3222,
-      "total": 82156
+      "own": 3268,
+      "total": 84356
     },
     "item": {
-      "own": 2376,
-      "total": 5813
+      "own": 2419,
+      "total": 5679
     },
     "kbd": {
-      "own": 898,
-      "total": 2625
+      "own": 956,
+      "total": 2691
     },
     "label": {
-      "own": 617,
-      "total": 2335
+      "own": 661,
+      "total": 2384
     },
     "list-detail-page": {
-      "own": 1765,
-      "total": 31317
+      "own": 1810,
+      "total": 31481
     },
     "login-form": {
-      "own": 1608,
-      "total": 17741
+      "own": 1649,
+      "total": 17760
     },
     "login-split": {
-      "own": 1638,
-      "total": 18617
+      "own": 1679,
+      "total": 18624
     },
     "menubar": {
-      "own": 1501,
-      "total": 55385
+      "own": 1555,
+      "total": 55189
     },
     "message": {
-      "own": 1924,
-      "total": 37183
+      "own": 1983,
+      "total": 36614
     },
     "meter": {
-      "own": 944,
-      "total": 5354
+      "own": 984,
+      "total": 5372
     },
     "native-select": {
-      "own": 1862,
-      "total": 4957
+      "own": 1904,
+      "total": 5091
     },
     "navigation-menu": {
-      "own": 2384,
-      "total": 40463
+      "own": 2427,
+      "total": 39579
     },
     "number-field": {
-      "own": 1716,
-      "total": 15052
+      "own": 1762,
+      "total": 15490
     },
     "number-ticker": {
-      "own": 738,
-      "total": 1683
+      "own": 756,
+      "total": 1705
     },
     "otp-verification": {
-      "own": 1188,
-      "total": 14876
+      "own": 1229,
+      "total": 15042
     },
     "pagination": {
-      "own": 992,
-      "total": 6546
+      "own": 1036,
+      "total": 6682
     },
     "plan": {
-      "own": 1520,
-      "total": 4880
+      "own": 1564,
+      "total": 5053
     },
     "popover": {
-      "own": 1539,
-      "total": 38211
+      "own": 1584,
+      "total": 38230
     },
     "progress": {
-      "own": 1291,
-      "total": 5883
+      "own": 1344,
+      "total": 5927
     },
     "radio-group": {
-      "own": 1392,
-      "total": 13923
+      "own": 1437,
+      "total": 14463
     },
     "rating": {
-      "own": 1137,
-      "total": 13910
+      "own": 1184,
+      "total": 14369
     },
     "reasoning": {
-      "own": 1499,
-      "total": 11852
+      "own": 1550,
+      "total": 11814
     },
     "resizable": {
-      "own": 1308,
-      "total": 18803
+      "own": 1359,
+      "total": 21475
     },
     "scroll-area": {
-      "own": 1092,
-      "total": 9579
+      "own": 1129,
+      "total": 9182
     },
     "select": {
-      "own": 2607,
-      "total": 45729
+      "own": 2657,
+      "total": 47789
     },
     "separator": {
-      "own": 557,
-      "total": 3826
+      "own": 591,
+      "total": 3693
     },
     "settings-page": {
-      "own": 1478,
-      "total": 37948
+      "own": 1530,
+      "total": 37916
     },
     "settings-section": {
-      "own": 1773,
-      "total": 17790
+      "own": 1822,
+      "total": 17741
     },
     "shimmer": {
-      "own": 744,
-      "total": 2461
+      "own": 805,
+      "total": 2528
     },
     "sidebar": {
-      "own": 4135,
-      "total": 58763
+      "own": 4165,
+      "total": 57266
     },
     "sidebar-nested": {
-      "own": 2859,
-      "total": 78735
+      "own": 2890,
+      "total": 76045
     },
     "signup-form": {
-      "own": 1673,
-      "total": 19896
+      "own": 1714,
+      "total": 19914
     },
     "skeleton": {
-      "own": 599,
-      "total": 2313
+      "own": 650,
+      "total": 2373
     },
     "slider": {
-      "own": 1194,
-      "total": 14685
+      "own": 1225,
+      "total": 14087
     },
     "sources": {
-      "own": 1332,
-      "total": 19601
+      "own": 1374,
+      "total": 19465
     },
     "sparkline": {
-      "own": 602,
-      "total": 85154
+      "own": 638,
+      "total": 96046
     },
     "spinner": {
-      "own": 434,
-      "total": 2776
+      "own": 468,
+      "total": 2900
     },
     "stat": {
-      "own": 1223,
-      "total": 4379
+      "own": 1277,
+      "total": 4536
     },
     "stepper": {
-      "own": 1571,
-      "total": 4658
+      "own": 1618,
+      "total": 4807
     },
     "stream": {
-      "own": 4958,
-      "total": 328109
+      "own": 4997,
+      "total": 351448
     },
     "switch": {
-      "own": 1348,
-      "total": 8248
+      "own": 1394,
+      "total": 8240
     },
     "table": {
-      "own": 1168,
-      "total": 2884
+      "own": 1219,
+      "total": 2945
     },
     "tabs": {
-      "own": 1834,
-      "total": 13456
+      "own": 1891,
+      "total": 13925
     },
     "textarea": {
-      "own": 1432,
-      "total": 6840
+      "own": 1482,
+      "total": 6706
     },
     "thread": {
-      "own": 2898,
-      "total": 11195
+      "own": 2943,
+      "total": 11055
     },
     "time-picker": {
-      "own": 1110,
-      "total": 51389
+      "own": 1139,
+      "total": 53793
     },
     "timeline": {
-      "own": 1305,
-      "total": 3022
+      "own": 1359,
+      "total": 3084
     },
     "toast": {
-      "own": 3083,
-      "total": 21261
+      "own": 3137,
+      "total": 21010
     },
     "toggle": {
-      "own": 1622,
-      "total": 7258
+      "own": 1665,
+      "total": 7220
     },
     "toggle-group": {
-      "own": 508,
-      "total": 7794
+      "own": 538,
+      "total": 8148
     },
     "tool-call": {
-      "own": 1778,
-      "total": 310354
+      "own": 1825,
+      "total": 319857
     },
     "toolbar": {
-      "own": 1045,
-      "total": 9758
+      "own": 1100,
+      "total": 10310
     },
     "tooltip": {
-      "own": 1100,
-      "total": 31227
+      "own": 1151,
+      "total": 30452
     },
     "tree-view": {
-      "own": 2291,
-      "total": 5321
+      "own": 2348,
+      "total": 5457
     },
     "typography": {
-      "own": 1681,
-      "total": 3415
+      "own": 1726,
+      "total": 3469
     },
     "usage-explorer": {
-      "own": 11600,
-      "total": 67340
+      "own": 11542,
+      "total": 70767
     },
     "utils": {
-      "own": 240,
-      "total": 240
+      "own": 269,
+      "total": 269
     }
   }
 }

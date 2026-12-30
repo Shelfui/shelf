@@ -60,7 +60,7 @@ export const Search = meta.story({
     </DashboardShell>
   ),
   play: async ({ canvas }) => {
-    await userEvent.click(canvas.getAllByRole("button", { name: "Search" })[0]!);
+    await userEvent.click(canvas.getAllByRole("button", { name: /Search/ })[0]!);
     const input = await screen.findByRole("combobox", { name: "Search" });
     await userEvent.type(input, "cust");
     await userEvent.click(await screen.findByRole("option", { name: "Customers" }));
@@ -84,7 +84,7 @@ export const Account = meta.story({
     </DashboardShell>
   ),
   play: async ({ canvas }) => {
-    await userEvent.click(canvas.getByRole("button", { name: "Account" }));
+    await userEvent.click(canvas.getByRole("button", { name: /Account/ }));
     const email = await screen.findByText("ada@example.com");
     await waitFor(() => expect(email).toBeVisible());
     await expect(screen.getByRole("menuitem", { name: "Log out" })).toBeInTheDocument();

@@ -5,27 +5,25 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "check": "shelf check && bun check --no-script && oxlint --type-aware --deny-warnings --disable-nested-config && bun fmt --check && vite build"
+    "check": "shelf check && bun check --no-script && bun lint && bun fmt --check && vite build"
   },
   "dependencies": {
-    "@base-ui/react": "^1.9.0",
-    "@fontsource-variable/geist": "^5.3.0",
-    "@fontsource-variable/geist-mono": "^5.3.0",
-    "@stylexjs/stylex": "^0.19.1",
-    "lucide-react": "^1.65.0",
+    "@base-ui/react": "^1.10.0",
+    "@fontsource-variable/geist": "^6.0.1",
+    "@fontsource-variable/geist-mono": "^6.0.1",
+    "@stylexjs/stylex": "^0.19.2",
+    "lucide-react": "^1.97.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@shelfui/cli": "file:../../packages/cli",
-    "@stylexjs/eslint-plugin": "0.19.1",
-    "@stylexjs/unplugin": "0.19.1",
-    "@types/react": "19.3.0",
+    "@stylexjs/eslint-plugin": "0.19.2",
+    "@stylexjs/unplugin": "0.19.2",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "oxlint": "1.90.0",
-    "oxlint-tsgolint": "7.0.2005",
-    "typescript": "7.0.2",
-    "vite": "8.3.5"
+    "@vitejs/plugin-react": "6.4.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
   }
 }

@@ -4,12 +4,12 @@
     "accordion": {
       "size": {
         "own": {
-          "js": 1101,
+          "js": 1145,
           "css": 852
         },
         "total": {
-          "js": 11261,
-          "css": 1888
+          "js": 11615,
+          "css": 1889
         }
       },
       "packages": 2,
@@ -33,12 +33,12 @@
     "alert": {
       "size": {
         "own": {
-          "js": 679,
-          "css": 400
+          "js": 725,
+          "css": 410
         },
         "total": {
-          "js": 1363,
-          "css": 1436
+          "js": 1418,
+          "css": 1447
         }
       },
       "packages": 1,
@@ -62,12 +62,12 @@
     "alert-dialog": {
       "size": {
         "own": {
-          "js": 1135,
-          "css": 747
+          "js": 1178,
+          "css": 750
         },
         "total": {
-          "js": 22304,
-          "css": 1783
+          "js": 22528,
+          "css": 1787
         }
       },
       "packages": 2,
@@ -91,12 +91,12 @@
     "analytics-dashboard": {
       "size": {
         "own": {
-          "js": 1766,
-          "css": 496
+          "js": 1811,
+          "css": 504
         },
         "total": {
-          "js": 121988,
-          "css": 2687
+          "js": 136482,
+          "css": 2699
         }
       },
       "packages": 1,
@@ -120,12 +120,12 @@
     "approval": {
       "size": {
         "own": {
-          "js": 636,
-          "css": 241
+          "js": 676,
+          "css": 247
         },
         "total": {
-          "js": 5302,
-          "css": 2622
+          "js": 5115,
+          "css": 2617
         }
       },
       "packages": 1,
@@ -149,12 +149,12 @@
     "aspect-ratio": {
       "size": {
         "own": {
-          "js": 441,
+          "js": 482,
           "css": 0
         },
         "total": {
-          "js": 1112,
-          "css": 259
+          "js": 1157,
+          "css": 260
         }
       },
       "packages": 1,
@@ -178,12 +178,12 @@
     "attachment": {
       "size": {
         "own": {
-          "js": 834,
-          "css": 378
+          "js": 876,
+          "css": 388
         },
         "total": {
-          "js": 6925,
-          "css": 2712
+          "js": 6827,
+          "css": 2705
         }
       },
       "packages": 1,
@@ -207,12 +207,12 @@
     "autocomplete": {
       "size": {
         "own": {
-          "js": 1515,
-          "css": 1132
+          "js": 1564,
+          "css": 1129
         },
         "total": {
-          "js": 47480,
-          "css": 2168
+          "js": 48411,
+          "css": 2166
         }
       },
       "packages": 2,
@@ -236,12 +236,12 @@
     "avatar": {
       "size": {
         "own": {
-          "js": 944,
-          "css": 642
+          "js": 986,
+          "css": 645
         },
         "total": {
-          "js": 5504,
-          "css": 1678
+          "js": 5446,
+          "css": 1682
         }
       },
       "packages": 2,
@@ -265,12 +265,12 @@
     "badge": {
       "size": {
         "own": {
-          "js": 623,
-          "css": 418
+          "js": 669,
+          "css": 425
         },
         "total": {
-          "js": 1313,
-          "css": 1454
+          "js": 1364,
+          "css": 1462
         }
       },
       "packages": 1,
@@ -294,12 +294,12 @@
     "breadcrumb": {
       "size": {
         "own": {
-          "js": 949,
-          "css": 509
+          "js": 990,
+          "css": 512
         },
         "total": {
-          "js": 3079,
-          "css": 1545
+          "js": 3221,
+          "css": 1549
         }
       },
       "packages": 1,
@@ -323,12 +323,12 @@
     "button": {
       "size": {
         "own": {
-          "js": 1508,
-          "css": 1525
+          "js": 1558,
+          "css": 1521
         },
         "total": {
-          "js": 5039,
-          "css": 2561
+          "js": 4848,
+          "css": 2558
         }
       },
       "packages": 2,
@@ -352,12 +352,12 @@
     "button-group": {
       "size": {
         "own": {
-          "js": 374,
+          "js": 404,
           "css": 0
         },
         "total": {
-          "js": 1050,
-          "css": 136
+          "js": 1087,
+          "css": 137
         }
       },
       "packages": 1,
@@ -381,12 +381,12 @@
     "calendar": {
       "size": {
         "own": {
-          "js": 1608,
-          "css": 996
+          "js": 1677,
+          "css": 995
         },
         "total": {
-          "js": 26689,
-          "css": 2969
+          "js": 26123,
+          "css": 2964
         }
       },
       "packages": 2,
@@ -410,12 +410,12 @@
     "card": {
       "size": {
         "own": {
-          "js": 724,
-          "css": 395
+          "js": 767,
+          "css": 403
         },
         "total": {
-          "js": 1407,
-          "css": 1431
+          "js": 1459,
+          "css": 1440
         }
       },
       "packages": 1,
@@ -439,12 +439,12 @@
     "carousel": {
       "size": {
         "own": {
-          "js": 1566,
-          "css": 382
+          "js": 1599,
+          "css": 389
         },
         "total": {
-          "js": 15003,
-          "css": 2837
+          "js": 14262,
+          "css": 2825
         }
       },
       "packages": 2,
@@ -468,12 +468,12 @@
     "chart": {
       "size": {
         "own": {
-          "js": 3370,
-          "css": 967
+          "js": 3403,
+          "css": 986
         },
         "total": {
-          "js": 86497,
-          "css": 2003
+          "js": 95095,
+          "css": 2023
         }
       },
       "packages": 2,
@@ -497,12 +497,12 @@
     "chart-area": {
       "size": {
         "own": {
-          "js": 762,
+          "js": 786,
           "css": 0
         },
         "total": {
-          "js": 84628,
-          "css": 2003
+          "js": 95967,
+          "css": 2023
         }
       },
       "packages": 1,
@@ -526,12 +526,12 @@
     "chart-bar": {
       "size": {
         "own": {
-          "js": 625,
+          "js": 655,
           "css": 0
         },
         "total": {
-          "js": 83135,
-          "css": 2003
+          "js": 95722,
+          "css": 2023
         }
       },
       "packages": 1,
@@ -555,12 +555,12 @@
     "chart-card": {
       "size": {
         "own": {
-          "js": 1257,
-          "css": 193
+          "js": 1287,
+          "css": 196
         },
         "total": {
-          "js": 112786,
-          "css": 2609
+          "js": 124227,
+          "css": 2614
         }
       },
       "packages": 1,
@@ -584,12 +584,12 @@
     "chart-funnel": {
       "size": {
         "own": {
-          "js": 1324,
-          "css": 102
+          "js": 1355,
+          "css": 107
         },
         "total": {
-          "js": 81618,
-          "css": 2035
+          "js": 91816,
+          "css": 2056
         }
       },
       "packages": 2,
@@ -613,12 +613,12 @@
     "chart-heatmap": {
       "size": {
         "own": {
-          "js": 1710,
-          "css": 668
+          "js": 1781,
+          "css": 688
         },
         "total": {
-          "js": 2464,
-          "css": 2270
+          "js": 2519,
+          "css": 2288
         }
       },
       "packages": 1,
@@ -642,12 +642,12 @@
     "chart-line": {
       "size": {
         "own": {
-          "js": 606,
+          "js": 633,
           "css": 0
         },
         "total": {
-          "js": 83778,
-          "css": 2003
+          "js": 95008,
+          "css": 2023
         }
       },
       "packages": 1,
@@ -671,12 +671,12 @@
     "chart-pie": {
       "size": {
         "own": {
-          "js": 1318,
-          "css": 126
+          "js": 1360,
+          "css": 131
         },
         "total": {
-          "js": 84898,
-          "css": 2033
+          "js": 94850,
+          "css": 2053
         }
       },
       "packages": 2,
@@ -700,12 +700,12 @@
     "chart-radar": {
       "size": {
         "own": {
-          "js": 1059,
+          "js": 1098,
           "css": 0
         },
         "total": {
-          "js": 81469,
-          "css": 2003
+          "js": 94972,
+          "css": 2023
         }
       },
       "packages": 1,
@@ -729,12 +729,12 @@
     "chart-radial": {
       "size": {
         "own": {
-          "js": 1058,
+          "js": 1103,
           "css": 0
         },
         "total": {
-          "js": 83846,
-          "css": 2003
+          "js": 96768,
+          "css": 2023
         }
       },
       "packages": 1,
@@ -758,12 +758,12 @@
     "chart-sankey": {
       "size": {
         "own": {
-          "js": 1219,
+          "js": 1258,
           "css": 0
         },
         "total": {
-          "js": 76471,
-          "css": 2003
+          "js": 92260,
+          "css": 2023
         }
       },
       "packages": 1,
@@ -787,12 +787,12 @@
     "chart-scatter": {
       "size": {
         "own": {
-          "js": 445,
+          "js": 474,
           "css": 0
         },
         "total": {
-          "js": 84306,
-          "css": 2003
+          "js": 94256,
+          "css": 2023
         }
       },
       "packages": 1,
@@ -816,12 +816,12 @@
     "chart-treemap": {
       "size": {
         "own": {
-          "js": 1068,
-          "css": 105
+          "js": 1112,
+          "css": 107
         },
         "total": {
-          "js": 77626,
-          "css": 2023
+          "js": 92844,
+          "css": 2046
         }
       },
       "packages": 2,
@@ -845,12 +845,12 @@
     "chat": {
       "size": {
         "own": {
-          "js": 2094,
-          "css": 468
+          "js": 2125,
+          "css": 474
         },
         "total": {
-          "js": 478918,
-          "css": 5547
+          "js": 502939,
+          "css": 5503
         }
       },
       "packages": 1,
@@ -874,12 +874,12 @@
     "checkbox": {
       "size": {
         "own": {
-          "js": 829,
-          "css": 596
+          "js": 873,
+          "css": 601
         },
         "total": {
-          "js": 9867,
-          "css": 1632
+          "js": 10008,
+          "css": 1638
         }
       },
       "packages": 2,
@@ -903,12 +903,12 @@
     "checkbox-group": {
       "size": {
         "own": {
-          "js": 380,
+          "js": 408,
           "css": 94
         },
         "total": {
-          "js": 4926,
-          "css": 1130
+          "js": 4851,
+          "css": 1131
         }
       },
       "packages": 2,
@@ -932,12 +932,12 @@
     "citation": {
       "size": {
         "own": {
-          "js": 792,
-          "css": 283
+          "js": 823,
+          "css": 290
         },
         "total": {
-          "js": 29525,
-          "css": 1923
+          "js": 29143,
+          "css": 1928
         }
       },
       "packages": 1,
@@ -961,12 +961,12 @@
     "code-block": {
       "size": {
         "own": {
-          "js": 2979,
-          "css": 810
+          "js": 3086,
+          "css": 815
         },
         "total": {
-          "js": 302181,
-          "css": 3087
+          "js": 311703,
+          "css": 3071
         }
       },
       "packages": 2,
@@ -990,12 +990,12 @@
     "collapsible": {
       "size": {
         "own": {
-          "js": 491,
-          "css": 188
+          "js": 523,
+          "css": 190
         },
         "total": {
-          "js": 7581,
-          "css": 1224
+          "js": 7483,
+          "css": 1227
         }
       },
       "packages": 2,
@@ -1019,12 +1019,12 @@
     "color-picker": {
       "size": {
         "own": {
-          "js": 1378,
-          "css": 548
+          "js": 1424,
+          "css": 560
         },
         "total": {
-          "js": 14990,
-          "css": 1966
+          "js": 15704,
+          "css": 1979
         }
       },
       "packages": 2,
@@ -1048,12 +1048,12 @@
     "combobox": {
       "size": {
         "own": {
-          "js": 1947,
-          "css": 1310
+          "js": 1992,
+          "css": 1308
         },
         "total": {
-          "js": 50276,
-          "css": 2346
+          "js": 51283,
+          "css": 2345
         }
       },
       "packages": 2,
@@ -1077,12 +1077,12 @@
     "command": {
       "size": {
         "own": {
-          "js": 1723,
-          "css": 1061
+          "js": 1771,
+          "css": 1065
         },
         "total": {
-          "js": 41658,
-          "css": 3498
+          "js": 42409,
+          "css": 3476
         }
       },
       "packages": 2,
@@ -1106,12 +1106,12 @@
     "composer": {
       "size": {
         "own": {
-          "js": 4920,
-          "css": 712
+          "js": 5051,
+          "css": 723
         },
         "total": {
-          "js": 128423,
-          "css": 3434
+          "js": 129482,
+          "css": 3415
         }
       },
       "packages": 9,
@@ -1135,12 +1135,12 @@
     "confirm-dialog": {
       "size": {
         "own": {
-          "js": 723,
+          "js": 751,
           "css": 0
         },
         "total": {
-          "js": 25593,
-          "css": 3174
+          "js": 25880,
+          "css": 3160
         }
       },
       "packages": 0,
@@ -1164,12 +1164,12 @@
     "context-menu": {
       "size": {
         "own": {
-          "js": 544,
+          "js": 569,
           "css": 0
         },
         "total": {
-          "js": 51653,
-          "css": 2026
+          "js": 50571,
+          "css": 2027
         }
       },
       "packages": 2,
@@ -1193,12 +1193,12 @@
     "copy-button": {
       "size": {
         "own": {
-          "js": 569,
+          "js": 598,
           "css": 0
         },
         "total": {
-          "js": 6787,
-          "css": 2561
+          "js": 6679,
+          "css": 2558
         }
       },
       "packages": 0,
@@ -1222,12 +1222,12 @@
     "dashboard-overview": {
       "size": {
         "own": {
-          "js": 1611,
-          "css": 493
+          "js": 1641,
+          "css": 506
         },
         "total": {
-          "js": 108662,
-          "css": 2899
+          "js": 119739,
+          "css": 2890
         }
       },
       "packages": 1,
@@ -1251,12 +1251,12 @@
     "dashboard-shell": {
       "size": {
         "own": {
-          "js": 2344,
-          "css": 842
+          "js": 2381,
+          "css": 845
         },
         "total": {
-          "js": 85435,
-          "css": 5074
+          "js": 83668,
+          "css": 5017
         }
       },
       "packages": 1,
@@ -1280,12 +1280,12 @@
     "data-table": {
       "size": {
         "own": {
-          "js": 2435,
-          "css": 651
+          "js": 2469,
+          "css": 649
         },
         "total": {
-          "js": 69836,
-          "css": 3460
+          "js": 71902,
+          "css": 3443
         }
       },
       "packages": 2,
@@ -1309,12 +1309,12 @@
     "data-table-virtual": {
       "size": {
         "own": {
-          "js": 1397,
-          "css": 565
+          "js": 1435,
+          "css": 585
         },
         "total": {
-          "js": 43515,
-          "css": 3600
+          "js": 46411,
+          "css": 3592
         }
       },
       "packages": 3,
@@ -1338,12 +1338,12 @@
     "date-picker": {
       "size": {
         "own": {
-          "js": 1118,
-          "css": 180
+          "js": 1202,
+          "css": 189
         },
         "total": {
-          "js": 60306,
-          "css": 3183
+          "js": 60204,
+          "css": 3171
         }
       },
       "packages": 2,
@@ -1367,12 +1367,12 @@
     "dialog": {
       "size": {
         "own": {
-          "js": 1293,
-          "css": 797
+          "js": 1340,
+          "css": 802
         },
         "total": {
-          "js": 25009,
-          "css": 2974
+          "js": 25095,
+          "css": 2967
         }
       },
       "packages": 2,
@@ -1396,12 +1396,12 @@
     "drawer": {
       "size": {
         "own": {
-          "js": 1559,
-          "css": 1235
+          "js": 1609,
+          "css": 1240
         },
         "total": {
-          "js": 32348,
-          "css": 2271
+          "js": 31700,
+          "css": 2277
         }
       },
       "packages": 2,
@@ -1425,12 +1425,12 @@
     "dropdown-menu": {
       "size": {
         "own": {
-          "js": 1665,
+          "js": 1713,
           "css": 990
         },
         "total": {
-          "js": 50933,
-          "css": 2026
+          "js": 49860,
+          "css": 2027
         }
       },
       "packages": 2,
@@ -1454,12 +1454,12 @@
     "dropzone": {
       "size": {
         "own": {
-          "js": 1679,
-          "css": 719
+          "js": 1725,
+          "css": 720
         },
         "total": {
-          "js": 11896,
-          "css": 2881
+          "js": 11714,
+          "css": 2876
         }
       },
       "packages": 2,
@@ -1483,12 +1483,12 @@
     "editor": {
       "size": {
         "own": {
-          "js": 3441,
-          "css": 1054
+          "js": 3476,
+          "css": 1058
         },
         "total": {
-          "js": 142421,
-          "css": 2484
+          "js": 143099,
+          "css": 2477
         }
       },
       "packages": 10,
@@ -1512,12 +1512,12 @@
     "editor-block-handle": {
       "size": {
         "own": {
-          "js": 1544,
-          "css": 167
+          "js": 1585,
+          "css": 187
         },
         "total": {
-          "js": 216989,
-          "css": 3708
+          "js": 215933,
+          "css": 3703
         }
       },
       "packages": 6,
@@ -1541,12 +1541,12 @@
     "editor-bubble-menu": {
       "size": {
         "own": {
-          "js": 1429,
-          "css": 114
+          "js": 1465,
+          "css": 120
         },
         "total": {
-          "js": 189242,
-          "css": 3884
+          "js": 188966,
+          "css": 3858
         }
       },
       "packages": 7,
@@ -1570,12 +1570,12 @@
     "editor-link-popover": {
       "size": {
         "own": {
-          "js": 1125,
-          "css": 134
+          "js": 1140,
+          "css": 139
         },
         "total": {
-          "js": 162318,
-          "css": 3705
+          "js": 163034,
+          "css": 3680
         }
       },
       "packages": 1,
@@ -1599,12 +1599,12 @@
     "editor-slash-menu": {
       "size": {
         "own": {
-          "js": 2260,
-          "css": 655
+          "js": 2300,
+          "css": 664
         },
         "total": {
-          "js": 135930,
-          "css": 2772
+          "js": 136524,
+          "css": 2769
         }
       },
       "packages": 5,
@@ -1628,12 +1628,12 @@
     "editor-suggestion": {
       "size": {
         "own": {
-          "js": 1964,
-          "css": 584
+          "js": 2001,
+          "css": 594
         },
         "total": {
-          "js": 86220,
-          "css": 1620
+          "js": 87597,
+          "css": 1631
         }
       },
       "packages": 5,
@@ -1657,12 +1657,12 @@
     "empty": {
       "size": {
         "own": {
-          "js": 887,
-          "css": 544
+          "js": 934,
+          "css": 558
         },
         "total": {
-          "js": 1575,
-          "css": 1580
+          "js": 1628,
+          "css": 1595
         }
       },
       "packages": 1,
@@ -1686,12 +1686,12 @@
     "field": {
       "size": {
         "own": {
-          "js": 660,
-          "css": 265
+          "js": 696,
+          "css": 270
         },
         "total": {
-          "js": 8518,
-          "css": 1301
+          "js": 8394,
+          "css": 1307
         }
       },
       "packages": 2,
@@ -1715,12 +1715,12 @@
     "fieldset": {
       "size": {
         "own": {
-          "js": 521,
-          "css": 233
+          "js": 559,
+          "css": 242
         },
         "total": {
-          "js": 3306,
-          "css": 1269
+          "js": 3216,
+          "css": 1279
         }
       },
       "packages": 2,
@@ -1744,12 +1744,12 @@
     "form": {
       "size": {
         "own": {
-          "js": 362,
-          "css": 86
+          "js": 396,
+          "css": 91
         },
         "total": {
-          "js": 3430,
-          "css": 1122
+          "js": 3281,
+          "css": 1128
         }
       },
       "packages": 2,
@@ -1773,12 +1773,12 @@
     "foundations": {
       "size": {
         "own": {
-          "js": 1432,
-          "css": 1921
+          "js": 1450,
+          "css": 2356
         },
         "total": {
-          "js": 1417,
-          "css": 1921
+          "js": 1436,
+          "css": 2356
         }
       },
       "packages": 3,
@@ -1799,12 +1799,12 @@
     "hover-card": {
       "size": {
         "own": {
-          "js": 973,
-          "css": 728
+          "js": 1013,
+          "css": 734
         },
         "total": {
-          "js": 29608,
-          "css": 1764
+          "js": 29305,
+          "css": 1771
         }
       },
       "packages": 2,
@@ -1828,11 +1828,11 @@
     "icons": {
       "size": {
         "own": {
-          "js": 1473,
+          "js": 1479,
           "css": 0
         },
         "total": {
-          "js": 7711,
+          "js": 7613,
           "css": 0
         }
       },
@@ -1857,12 +1857,12 @@
     "input": {
       "size": {
         "own": {
-          "js": 734,
-          "css": 571
+          "js": 775,
+          "css": 577
         },
         "total": {
-          "js": 5122,
-          "css": 1607
+          "js": 4974,
+          "css": 1614
         }
       },
       "packages": 2,
@@ -1886,12 +1886,12 @@
     "input-group": {
       "size": {
         "own": {
-          "js": 811,
-          "css": 723
+          "js": 853,
+          "css": 728
         },
         "total": {
-          "js": 5229,
-          "css": 1759
+          "js": 5092,
+          "css": 1765
         }
       },
       "packages": 2,
@@ -1915,12 +1915,12 @@
     "input-otp": {
       "size": {
         "own": {
-          "js": 771,
-          "css": 557
+          "js": 811,
+          "css": 563
         },
         "total": {
-          "js": 9435,
-          "css": 1593
+          "js": 9602,
+          "css": 1600
         }
       },
       "packages": 2,
@@ -1944,12 +1944,12 @@
     "invoices-table": {
       "size": {
         "own": {
-          "js": 2502,
-          "css": 720
+          "js": 2540,
+          "css": 728
         },
         "total": {
-          "js": 78138,
-          "css": 4018
+          "js": 80371,
+          "css": 3985
         }
       },
       "packages": 1,
@@ -1973,12 +1973,12 @@
     "item": {
       "size": {
         "own": {
-          "js": 1380,
-          "css": 996
+          "js": 1425,
+          "css": 994
         },
         "total": {
-          "js": 3722,
-          "css": 2091
+          "js": 3592,
+          "css": 2087
         }
       },
       "packages": 2,
@@ -2002,12 +2002,12 @@
     "kbd": {
       "size": {
         "own": {
-          "js": 534,
-          "css": 364
+          "js": 581,
+          "css": 375
         },
         "total": {
-          "js": 1225,
-          "css": 1400
+          "js": 1279,
+          "css": 1412
         }
       },
       "packages": 1,
@@ -2031,12 +2031,12 @@
     "label": {
       "size": {
         "own": {
-          "js": 422,
-          "css": 195
+          "js": 461,
+          "css": 200
         },
         "total": {
-          "js": 1104,
-          "css": 1231
+          "js": 1147,
+          "css": 1237
         }
       },
       "packages": 1,
@@ -2060,12 +2060,12 @@
     "list-detail-page": {
       "size": {
         "own": {
-          "js": 1266,
-          "css": 499
+          "js": 1301,
+          "css": 509
         },
         "total": {
-          "js": 27579,
-          "css": 3738
+          "js": 27754,
+          "css": 3727
         }
       },
       "packages": 1,
@@ -2089,12 +2089,12 @@
     "login-form": {
       "size": {
         "own": {
-          "js": 1158,
-          "css": 450
+          "js": 1194,
+          "css": 455
         },
         "total": {
-          "js": 14649,
-          "css": 3092
+          "js": 14672,
+          "css": 3088
         }
       },
       "packages": 1,
@@ -2118,12 +2118,12 @@
     "login-split": {
       "size": {
         "own": {
-          "js": 862,
-          "css": 776
+          "js": 897,
+          "css": 782
         },
         "total": {
-          "js": 15140,
-          "css": 3477
+          "js": 15146,
+          "css": 3478
         }
       },
       "packages": 1,
@@ -2147,12 +2147,12 @@
     "menubar": {
       "size": {
         "own": {
-          "js": 974,
-          "css": 527
+          "js": 1021,
+          "css": 534
         },
         "total": {
-          "js": 53221,
-          "css": 2164
+          "js": 53027,
+          "css": 2162
         }
       },
       "packages": 2,
@@ -2176,12 +2176,12 @@
     "message": {
       "size": {
         "own": {
-          "js": 1289,
+          "js": 1348,
           "css": 635
         },
         "total": {
-          "js": 34178,
-          "css": 3005
+          "js": 33619,
+          "css": 2995
         }
       },
       "packages": 1,
@@ -2205,12 +2205,12 @@
     "meter": {
       "size": {
         "own": {
-          "js": 607,
-          "css": 337
+          "js": 642,
+          "css": 342
         },
         "total": {
-          "js": 3981,
-          "css": 1373
+          "js": 3993,
+          "css": 1379
         }
       },
       "packages": 2,
@@ -2234,12 +2234,12 @@
     "native-select": {
       "size": {
         "own": {
-          "js": 1028,
-          "css": 834
+          "js": 1073,
+          "css": 831
         },
         "total": {
-          "js": 3087,
-          "css": 1870
+          "js": 3223,
+          "css": 1868
         }
       },
       "packages": 1,
@@ -2263,12 +2263,12 @@
     "navigation-menu": {
       "size": {
         "own": {
-          "js": 1374,
+          "js": 1417,
           "css": 1010
         },
         "total": {
-          "js": 38417,
-          "css": 2046
+          "js": 37532,
+          "css": 2047
         }
       },
       "packages": 2,
@@ -2292,12 +2292,12 @@
     "number-field": {
       "size": {
         "own": {
-          "js": 1009,
-          "css": 707
+          "js": 1054,
+          "css": 708
         },
         "total": {
-          "js": 13309,
-          "css": 1743
+          "js": 13745,
+          "css": 1745
         }
       },
       "packages": 2,
@@ -2321,12 +2321,12 @@
     "number-ticker": {
       "size": {
         "own": {
-          "js": 738,
+          "js": 756,
           "css": 0
         },
         "total": {
-          "js": 1407,
-          "css": 276
+          "js": 1427,
+          "css": 278
         }
       },
       "packages": 1,
@@ -2350,12 +2350,12 @@
     "otp-verification": {
       "size": {
         "own": {
-          "js": 929,
-          "css": 259
+          "js": 962,
+          "css": 267
         },
         "total": {
-          "js": 12063,
-          "css": 2813
+          "js": 12230,
+          "css": 2812
         }
       },
       "packages": 1,
@@ -2379,12 +2379,12 @@
     "pagination": {
       "size": {
         "own": {
-          "js": 809,
-          "css": 183
+          "js": 844,
+          "css": 192
         },
         "total": {
-          "js": 3955,
-          "css": 2591
+          "js": 4092,
+          "css": 2590
         }
       },
       "packages": 1,
@@ -2408,12 +2408,12 @@
     "plan": {
       "size": {
         "own": {
-          "js": 905,
-          "css": 615
+          "js": 944,
+          "css": 620
         },
         "total": {
-          "js": 3120,
-          "css": 1760
+          "js": 3268,
+          "css": 1785
         }
       },
       "packages": 1,
@@ -2437,12 +2437,12 @@
     "popover": {
       "size": {
         "own": {
-          "js": 966,
-          "css": 573
+          "js": 1002,
+          "css": 582
         },
         "total": {
-          "js": 36602,
-          "css": 1609
+          "js": 36611,
+          "css": 1619
         }
       },
       "packages": 2,
@@ -2466,12 +2466,12 @@
     "progress": {
       "size": {
         "own": {
-          "js": 706,
-          "css": 585
+          "js": 743,
+          "css": 601
         },
         "total": {
-          "js": 4262,
-          "css": 1621
+          "js": 4289,
+          "css": 1638
         }
       },
       "packages": 2,
@@ -2495,12 +2495,12 @@
     "radio-group": {
       "size": {
         "own": {
-          "js": 788,
-          "css": 604
+          "js": 830,
+          "css": 607
         },
         "total": {
-          "js": 12283,
-          "css": 1640
+          "js": 12819,
+          "css": 1644
         }
       },
       "packages": 2,
@@ -2524,12 +2524,12 @@
     "rating": {
       "size": {
         "own": {
-          "js": 858,
-          "css": 279
+          "js": 893,
+          "css": 291
         },
         "total": {
-          "js": 12595,
-          "css": 1315
+          "js": 13041,
+          "css": 1328
         }
       },
       "packages": 2,
@@ -2553,12 +2553,12 @@
     "reasoning": {
       "size": {
         "own": {
-          "js": 999,
-          "css": 500
+          "js": 1044,
+          "css": 506
         },
         "total": {
-          "js": 9920,
-          "css": 1932
+          "js": 9864,
+          "css": 1950
         }
       },
       "packages": 1,
@@ -2582,12 +2582,12 @@
     "resizable": {
       "size": {
         "own": {
-          "js": 862,
-          "css": 446
+          "js": 902,
+          "css": 457
         },
         "total": {
-          "js": 17321,
-          "css": 1482
+          "js": 19981,
+          "css": 1494
         }
       },
       "packages": 2,
@@ -2611,12 +2611,12 @@
     "scroll-area": {
       "size": {
         "own": {
-          "js": 656,
-          "css": 436
+          "js": 689,
+          "css": 440
         },
         "total": {
-          "js": 8107,
-          "css": 1472
+          "js": 7705,
+          "css": 1477
         }
       },
       "packages": 2,
@@ -2640,12 +2640,12 @@
     "select": {
       "size": {
         "own": {
-          "js": 1520,
-          "css": 1087
+          "js": 1567,
+          "css": 1090
         },
         "total": {
-          "js": 43606,
-          "css": 2123
+          "js": 45662,
+          "css": 2127
         }
       },
       "packages": 2,
@@ -2669,12 +2669,12 @@
     "separator": {
       "size": {
         "own": {
-          "js": 440,
-          "css": 117
+          "js": 469,
+          "css": 122
         },
         "total": {
-          "js": 2673,
-          "css": 1153
+          "js": 2534,
+          "css": 1159
         }
       },
       "packages": 2,
@@ -2698,12 +2698,12 @@
     "settings-page": {
       "size": {
         "own": {
-          "js": 1007,
-          "css": 471
+          "js": 1049,
+          "css": 481
         },
         "total": {
-          "js": 34291,
-          "css": 3657
+          "js": 34269,
+          "css": 3647
         }
       },
       "packages": 1,
@@ -2727,12 +2727,12 @@
     "settings-section": {
       "size": {
         "own": {
-          "js": 1322,
-          "css": 451
+          "js": 1364,
+          "css": 458
         },
         "total": {
-          "js": 14656,
-          "css": 3134
+          "js": 14616,
+          "css": 3125
         }
       },
       "packages": 1,
@@ -2756,12 +2756,12 @@
     "shimmer": {
       "size": {
         "own": {
-          "js": 430,
-          "css": 314
+          "js": 469,
+          "css": 336
         },
         "total": {
-          "js": 1111,
-          "css": 1350
+          "js": 1155,
+          "css": 1373
         }
       },
       "packages": 1,
@@ -2785,12 +2785,12 @@
     "sidebar": {
       "size": {
         "own": {
-          "js": 2910,
-          "css": 1225
+          "js": 2939,
+          "css": 1226
         },
         "total": {
-          "js": 54842,
-          "css": 3921
+          "js": 53374,
+          "css": 3892
         }
       },
       "packages": 2,
@@ -2814,12 +2814,12 @@
     "sidebar-nested": {
       "size": {
         "own": {
-          "js": 1936,
-          "css": 923
+          "js": 1970,
+          "css": 920
         },
         "total": {
-          "js": 74085,
-          "css": 4650
+          "js": 71445,
+          "css": 4600
         }
       },
       "packages": 1,
@@ -2843,12 +2843,12 @@
     "signup-form": {
       "size": {
         "own": {
-          "js": 1267,
-          "css": 406
+          "js": 1302,
+          "css": 412
         },
         "total": {
-          "js": 16825,
-          "css": 3071
+          "js": 16849,
+          "css": 3065
         }
       },
       "packages": 1,
@@ -2872,12 +2872,12 @@
     "skeleton": {
       "size": {
         "own": {
-          "js": 394,
-          "css": 205
+          "js": 428,
+          "css": 222
         },
         "total": {
-          "js": 1072,
-          "css": 1241
+          "js": 1114,
+          "css": 1259
         }
       },
       "packages": 1,
@@ -2901,12 +2901,12 @@
     "slider": {
       "size": {
         "own": {
-          "js": 734,
-          "css": 460
+          "js": 769,
+          "css": 456
         },
         "total": {
-          "js": 13189,
-          "css": 1496
+          "js": 12594,
+          "css": 1493
         }
       },
       "packages": 2,
@@ -2930,12 +2930,12 @@
     "sources": {
       "size": {
         "own": {
-          "js": 809,
-          "css": 523
+          "js": 843,
+          "css": 531
         },
         "total": {
-          "js": 17355,
-          "css": 2246
+          "js": 17214,
+          "css": 2251
         }
       },
       "packages": 1,
@@ -2959,12 +2959,12 @@
     "sparkline": {
       "size": {
         "own": {
-          "js": 602,
+          "js": 638,
           "css": 0
         },
         "total": {
-          "js": 83124,
-          "css": 2030
+          "js": 93998,
+          "css": 2048
         }
       },
       "packages": 2,
@@ -2988,12 +2988,12 @@
     "spinner": {
       "size": {
         "own": {
-          "js": 434,
+          "js": 468,
           "css": 0
         },
         "total": {
-          "js": 2510,
-          "css": 266
+          "js": 2635,
+          "css": 265
         }
       },
       "packages": 1,
@@ -3017,12 +3017,12 @@
     "stat": {
       "size": {
         "own": {
-          "js": 799,
-          "css": 424
+          "js": 843,
+          "css": 434
         },
         "total": {
-          "js": 2919,
-          "css": 1460
+          "js": 3065,
+          "css": 1471
         }
       },
       "packages": 1,
@@ -3046,12 +3046,12 @@
     "stepper": {
       "size": {
         "own": {
-          "js": 970,
-          "css": 601
+          "js": 1014,
+          "css": 604
         },
         "total": {
-          "js": 3021,
-          "css": 1637
+          "js": 3166,
+          "css": 1641
         }
       },
       "packages": 1,
@@ -3075,12 +3075,12 @@
     "stream": {
       "size": {
         "own": {
-          "js": 3770,
-          "css": 1188
+          "js": 3803,
+          "css": 1194
         },
         "total": {
-          "js": 324366,
-          "css": 3743
+          "js": 347741,
+          "css": 3707
         }
       },
       "packages": 3,
@@ -3104,12 +3104,12 @@
     "switch": {
       "size": {
         "own": {
-          "js": 745,
-          "css": 603
+          "js": 788,
+          "css": 606
         },
         "total": {
-          "js": 6609,
-          "css": 1639
+          "js": 6597,
+          "css": 1643
         }
       },
       "packages": 2,
@@ -3133,12 +3133,12 @@
     "table": {
       "size": {
         "own": {
-          "js": 770,
-          "css": 398
+          "js": 815,
+          "css": 404
         },
         "total": {
-          "js": 1450,
-          "css": 1434
+          "js": 1504,
+          "css": 1441
         }
       },
       "packages": 1,
@@ -3162,12 +3162,12 @@
     "tabs": {
       "size": {
         "own": {
-          "js": 1007,
-          "css": 827
+          "js": 1058,
+          "css": 833
         },
         "total": {
-          "js": 11593,
-          "css": 1863
+          "js": 12055,
+          "css": 1870
         }
       },
       "packages": 2,
@@ -3191,12 +3191,12 @@
     "textarea": {
       "size": {
         "own": {
-          "js": 797,
-          "css": 635
+          "js": 842,
+          "css": 640
         },
         "total": {
-          "js": 5169,
-          "css": 1671
+          "js": 5029,
+          "css": 1677
         }
       },
       "packages": 2,
@@ -3220,12 +3220,12 @@
     "thread": {
       "size": {
         "own": {
-          "js": 2241,
-          "css": 657
+          "js": 2285,
+          "css": 658
         },
         "total": {
-          "js": 8222,
-          "css": 2973
+          "js": 8092,
+          "css": 2963
         }
       },
       "packages": 1,
@@ -3249,12 +3249,12 @@
     "time-picker": {
       "size": {
         "own": {
-          "js": 976,
-          "css": 134
+          "js": 997,
+          "css": 142
         },
         "total": {
-          "js": 49042,
-          "css": 2347
+          "js": 51451,
+          "css": 2342
         }
       },
       "packages": 1,
@@ -3278,12 +3278,12 @@
     "timeline": {
       "size": {
         "own": {
-          "js": 788,
-          "css": 517
+          "js": 829,
+          "css": 530
         },
         "total": {
-          "js": 1469,
-          "css": 1553
+          "js": 1517,
+          "css": 1567
         }
       },
       "packages": 1,
@@ -3307,12 +3307,12 @@
     "toast": {
       "size": {
         "own": {
-          "js": 1900,
+          "js": 1954,
           "css": 1183
         },
         "total": {
-          "js": 17862,
-          "css": 3399
+          "js": 17636,
+          "css": 3374
         }
       },
       "packages": 2,
@@ -3336,12 +3336,12 @@
     "toggle": {
       "size": {
         "own": {
-          "js": 852,
-          "css": 770
+          "js": 893,
+          "css": 772
         },
         "total": {
-          "js": 5452,
-          "css": 1806
+          "js": 5411,
+          "css": 1809
         }
       },
       "packages": 2,
@@ -3365,12 +3365,12 @@
     "toggle-group": {
       "size": {
         "own": {
-          "js": 413,
-          "css": 95
+          "js": 440,
+          "css": 98
         },
         "total": {
-          "js": 6663,
-          "css": 1131
+          "js": 7013,
+          "css": 1135
         }
       },
       "packages": 2,
@@ -3394,12 +3394,12 @@
     "tool-call": {
       "size": {
         "own": {
-          "js": 1182,
-          "css": 596
+          "js": 1223,
+          "css": 602
         },
         "total": {
-          "js": 306964,
-          "css": 3390
+          "js": 316498,
+          "css": 3359
         }
       },
       "packages": 1,
@@ -3423,12 +3423,12 @@
     "toolbar": {
       "size": {
         "own": {
-          "js": 722,
-          "css": 323
+          "js": 766,
+          "css": 334
         },
         "total": {
-          "js": 8399,
-          "css": 1359
+          "js": 8939,
+          "css": 1371
         }
       },
       "packages": 2,
@@ -3452,12 +3452,12 @@
     "tooltip": {
       "size": {
         "own": {
-          "js": 705,
-          "css": 395
+          "js": 748,
+          "css": 403
         },
         "total": {
-          "js": 29796,
-          "css": 1431
+          "js": 29012,
+          "css": 1440
         }
       },
       "packages": 2,
@@ -3481,12 +3481,12 @@
     "tree-view": {
       "size": {
         "own": {
-          "js": 1658,
-          "css": 633
+          "js": 1705,
+          "css": 643
         },
         "total": {
-          "js": 3652,
-          "css": 1669
+          "js": 3777,
+          "css": 1680
         }
       },
       "packages": 1,
@@ -3510,12 +3510,12 @@
     "typography": {
       "size": {
         "own": {
-          "js": 1057,
-          "css": 624
+          "js": 1094,
+          "css": 632
         },
         "total": {
-          "js": 1755,
-          "css": 1660
+          "js": 1800,
+          "css": 1669
         }
       },
       "packages": 1,
@@ -3539,12 +3539,12 @@
     "usage-explorer": {
       "size": {
         "own": {
-          "js": 9172,
-          "css": 2428
+          "js": 9118,
+          "css": 2424
         },
         "total": {
-          "js": 62661,
-          "css": 4679
+          "js": 66116,
+          "css": 4651
         }
       },
       "packages": 12,
@@ -3568,11 +3568,11 @@
     "utils": {
       "size": {
         "own": {
-          "js": 240,
+          "js": 269,
           "css": 0
         },
         "total": {
-          "js": 240,
+          "js": 269,
           "css": 0
         }
       },

@@ -1,7 +1,7 @@
 import { type HighlighterCore, createHighlighterCore } from "shiki/core";
 import { createJavaScriptRegexEngine } from "shiki/engine/javascript";
 
-export type Language = "tsx" | "bash" | "css" | "json" | "yaml";
+export type Language = "tsx" | "bash" | "css" | "json" | "yaml" | "toml";
 
 let highlighter: Promise<HighlighterCore> | undefined;
 
@@ -17,6 +17,7 @@ function getHighlighter(): Promise<HighlighterCore> {
       import("shiki/dist/langs/css.mjs"),
       import("shiki/dist/langs/json.mjs"),
       import("shiki/dist/langs/yaml.mjs"),
+      import("shiki/dist/langs/toml.mjs"),
     ],
     engine: createJavaScriptRegexEngine(),
   });

@@ -54,9 +54,7 @@ export function NumberTicker({
     return () => cancelAnimationFrame(frame);
   }, [value, duration]);
 
-  const formatKey = JSON.stringify(format);
-  // oxlint-disable-next-line react-hooks/exhaustive-deps -- `formatKey` stands for `format`, which is usually a new object each render.
-  const formatter = useMemo(() => new Intl.NumberFormat(locale, format), [locale, formatKey]);
+  const formatter = useMemo(() => new Intl.NumberFormat(locale, format), [locale, format]);
 
   return (
     <span data-slot="number-ticker" {...props} {...stylex.props(styles.root, style)}>

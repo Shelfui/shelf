@@ -19,11 +19,7 @@ import { ChevronDownIcon, ChevronLeftIcon, ChevronRightIcon, ChevronUpIcon } fro
 import { type Styled, isAriaTrue } from "../../lib/utils";
 
 type StyleProps =
-  | "classNames"
-  | "styles"
-  | "modifiersClassNames"
-  | "modifiersStyles"
-  | "components";
+  "classNames" | "styles" | "modifiersClassNames" | "modifiersStyles" | "components";
 
 export type CalendarProps = DayPickerProps extends infer Props
   ? Props extends unknown
@@ -99,13 +95,15 @@ function Day({ day: _day, modifiers, className: _className, style: _style, ...pr
 }
 
 function DayButton({
-  day: _day,
+  day,
   modifiers,
   className: _className,
   style: _style,
   ...props
 }: DayButtonProps) {
   const ref = useRef<HTMLButtonElement>(null);
+  const dayNumber = String(day.date.getDate());
+  const label = props["aria-label"];
 
   // DayPicker moves focus by marking a day `focused`; the button follows.
   useEffect(() => {
@@ -116,6 +114,8 @@ function DayButton({
     <button
       ref={ref}
       {...props}
+      // DayPicker's label uses ordinals ("28th"), which speech input does not match to the visible "28".
+      aria-label={label ? `${label} ${dayNumber}` : dayNumber}
       {...stylex.props(
         buttonStyles("ghost", "icon"),
         styles.dayButton,

@@ -2,7 +2,13 @@
   "name": "stepper",
   "type": "component",
   "description": "Progress through a multi-step flow, with the current step marked for assistive technology.",
-  "files": [{ "path": "stepper.tsx" }],
-  "dependencies": { "@stylexjs/stylex": "^0.19.1" },
+  "files": [
+    {
+      "path": "stepper.tsx"
+    }
+  ],
+  "dependencies": {
+    "@stylexjs/stylex": "^0.19.2"
+  },
   "shelfDependencies": ["foundations", "icons", "utils"]
 }

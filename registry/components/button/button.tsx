@@ -16,14 +16,7 @@ import { type Styled, isAriaTrue } from "../../lib/utils";
 
 export type ButtonVariant = "default" | "outline" | "secondary" | "ghost" | "destructive" | "link";
 export type ButtonSize =
-  | "xs"
-  | "sm"
-  | "default"
-  | "lg"
-  | "icon-xs"
-  | "icon-sm"
-  | "icon"
-  | "icon-lg";
+  "xs" | "sm" | "default" | "lg" | "icon-xs" | "icon-sm" | "icon" | "icon-lg";
 
 export interface ButtonProps extends Styled<React.ComponentProps<typeof BaseButton>> {
   variant?: ButtonVariant;

@@ -2,9 +2,13 @@
   "name": "shimmer",
   "type": "component",
   "description": "Text with a soft highlight sweeping across it, for a label that stands for work in progress.",
-  "files": [{ "path": "shimmer.tsx" }],
+  "files": [
+    {
+      "path": "shimmer.tsx"
+    }
+  ],
   "dependencies": {
-    "@stylexjs/stylex": "^0.19.1"
+    "@stylexjs/stylex": "^0.19.2"
   },
   "shelfDependencies": ["foundations", "utils"]
 }

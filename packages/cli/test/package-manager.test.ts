@@ -68,20 +68,22 @@ describe("commands", () => {
       "yarn add react@19",
       "bun add react@19",
     ]);
-    expect(PACKAGE_MANAGERS.map((pm) => addArgs(pm, ["oxfmt"], { dev: true }).join(" "))).toEqual([
-      "npm install -D oxfmt",
-      "pnpm add -D oxfmt",
-      "yarn add -D oxfmt",
-      "bun add -d oxfmt",
+    expect(
+      PACKAGE_MANAGERS.map((pm) => addArgs(pm, ["left-pad"], { dev: true }).join(" ")),
+    ).toEqual([
+      "npm install -D left-pad",
+      "pnpm add -D left-pad",
+      "yarn add -D left-pad",
+      "bun add -d left-pad",
     ]);
   });
 
   test("running a local bin", () => {
-    expect(PACKAGE_MANAGERS.map((pm) => runArgs(pm, "oxfmt", ["--check"]).join(" "))).toEqual([
-      "npx oxfmt --check",
-      "pnpm exec oxfmt --check",
-      "yarn oxfmt --check",
-      "bunx oxfmt --check",
+    expect(PACKAGE_MANAGERS.map((pm) => runArgs(pm, "left-pad", ["--check"]).join(" "))).toEqual([
+      "npx left-pad --check",
+      "pnpm exec left-pad --check",
+      "yarn left-pad --check",
+      "bunx left-pad --check",
     ]);
   });
 });

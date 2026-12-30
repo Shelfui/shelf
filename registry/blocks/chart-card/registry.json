@@ -2,9 +2,13 @@
   "name": "chart-card",
   "type": "block",
   "description": "A card with a headline figure, its change, a date range switch, and an area chart.",
-  "files": [{ "path": "chart-card.tsx" }],
+  "files": [
+    {
+      "path": "chart-card.tsx"
+    }
+  ],
   "dependencies": {
-    "@stylexjs/stylex": "^0.19.1"
+    "@stylexjs/stylex": "^0.19.2"
   },
   "shelfDependencies": [
     "badge",

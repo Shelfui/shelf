@@ -130,6 +130,8 @@ function Trigger({
   children,
   ...props
 }: TriggerProps & { placeholder: string; children: ReactNode }) {
+  const visible = typeof children === "string" && children !== "" ? children : placeholder;
+  const name = props["aria-label"];
   return (
     <Popover.Trigger
       disabled={disabled}
@@ -139,6 +141,7 @@ function Trigger({
           variant="outline"
           {...props}
           disabled={disabled}
+          aria-label={name ? `${visible}, ${name}` : undefined}
           style={[styles.trigger, style]}
         />
       }

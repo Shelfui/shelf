@@ -1,0 +1,60 @@
+[lint]
+typeAware = true
+denyWarnings = true
+plugins = [{ name = "stylex", specifier = "@stylexjs/eslint-plugin" }]
+ignorePatterns = [".next/**", ".shelf/**", "next-env.d.ts"]
+
+[lint.categories]
+correctness = "error"
+suspicious = "error"
+
+[lint.rules]
+"jsx-a11y/*" = "off"
+"promise/*" = "off"
+"n/*" = "off"
+"bun/*" = "off"
+"bun:test/*" = "off"
+"@next/next/*" = "off"
+"react/react-in-jsx-scope" = "off"
+"react/rules-of-hooks" = "error"
+"react/exhaustive-deps" = "error"
+"typescript/no-floating-promises" = "error"
+"typescript/no-shadow" = "off"
+"typescript/no-unsafe-argument" = "off"
+"typescript/no-unsafe-assignment" = "off"
+"typescript/no-unsafe-call" = "off"
+"typescript/no-unsafe-member-access" = "off"
+"typescript/no-unsafe-return" = "off"
+"typescript/require-await" = "off"
+"typescript/unbound-method" = "off"
+"import/no-unassigned-import" = ["error", { allow = ["**/*.css"] }]
+"stylex/valid-styles" = "error"
+"stylex/valid-shorthands" = "error"
+"stylex/no-unused" = "error"
+"stylex/enforce-extension" = "error"
+
+[[lint.overrides]]
+files = ["src/demos/**", "src/components/ui/**", "src/components/blocks/**"]
+rules = { "no-restricted-imports" = [
+  "error",
+  { paths = [
+    { name = "lucide-react", message = "Import icons from the Shelf icons item (components/icons/icons.tsx) so users can swap the icon library in one file." },
+  ] },
+] }
+
+[[lint.overrides]]
+files = ["src/components/ui/icons.tsx"]
+rules = { "no-restricted-imports" = "off" }
+
+[fmt]
+printWidth = 100
+ignorePatterns = [
+  ".next/**",
+  ".shelf/**",
+  "next-env.d.ts",
+  "bun.lock",
+  "**/*.md",
+  "src/components/ui/**",
+  "src/components/blocks/**",
+  "src/demos/**/*.json",
+]

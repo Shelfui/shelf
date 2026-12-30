@@ -92,12 +92,12 @@ export function BlockViewer({
       </div>
       <Tabs.Panel value="preview" keepMounted>
         <div {...stylex.props(styles.frame)} style={{ height, maxWidth: width }}>
+          {/* The frame shows this site's own page and reads its stored theme, so it keeps its origin. */}
+          {/* oxlint-disable-next-line react/iframe-missing-sandbox */}
           <iframe
             src={`/view/${name}`}
             title={`${title} preview`}
             loading="lazy"
-            // The frame shows this site's own page and reads its stored theme, so it keeps its origin.
-            // oxlint-disable-next-line react/iframe-missing-sandbox
             sandbox="allow-forms allow-same-origin allow-scripts"
             {...stylex.props(styles.iframe)}
           />

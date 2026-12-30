@@ -7,11 +7,11 @@
     "./*": "./src/components/ui/*.tsx"
   },
   "dependencies": {
-    "@base-ui/react": "^1.8.0",
-    "@fontsource-variable/geist": "^5.3.0",
-    "@fontsource-variable/geist-mono": "^5.3.0",
-    "@stylexjs/stylex": "^0.19.1",
-    "lucide-react": "^1.47.0",
-    "react": "19.3.0"
+    "@base-ui/react": "^1.10.0",
+    "@fontsource-variable/geist": "^6.0.1",
+    "@fontsource-variable/geist-mono": "^6.0.1",
+    "@stylexjs/stylex": "^0.19.2",
+    "lucide-react": "^1.97.0",
+    "react": "19.3.1"
   }
 }

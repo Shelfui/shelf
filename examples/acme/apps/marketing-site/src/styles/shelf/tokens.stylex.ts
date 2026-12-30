@@ -31,13 +31,31 @@ export const colors = stylex.defineVars({
   ring: "#8f8f8f",
   /** Covers the page behind modal surfaces such as dialogs. */
   overlay: "rgb(0 0 0 / 40%)",
+  /**
+   * Data series, in order, from strongest to faintest. Monochrome by default: tell series apart
+   * with the `pattern` prop (solid, hatch, dots), or override these for a colored palette.
+   */
+  chart1: "oklch(0.2 0 0)",
+  chart2: "oklch(0.42 0 0)",
+  chart3: "oklch(0.58 0 0)",
+  chart4: "oklch(0.7 0 0)",
+  chart5: "oklch(0.8 0 0)",
+  chart6: "oklch(0.88 0 0)",
+  /** Gridlines behind a chart. Quieter than `border`, still 1.5:1 against `background`. */
+  chartGrid: "#d4d4d4",
+  /** The band or line that follows the pointer across a chart. */
+  chartCursor: "rgb(0 0 0 / 5%)",
 });
 
-/** Load the typefaces with `fonts.css`. */
+/**
+ * Typefaces. `fonts.css` loads the defaults. To use your own, define `--font-sans` and
+ * `--font-mono` (with next/font: `variable: "--font-sans"`), or edit these two values.
+ */
 export const typography = stylex.defineVars({
-  fontFamily: '"Geist Variable", ui-sans-serif, system-ui, sans-serif',
+  fontFamily: 'var(--font-sans, "Geist Variable"), ui-sans-serif, system-ui, sans-serif',
   /** Code, keyboard keys, and one-time codes. */
-  fontFamilyMono: '"Geist Mono Variable", ui-monospace, SFMono-Regular, Menlo, monospace',
+  fontFamilyMono:
+    'var(--font-mono, "Geist Mono Variable"), ui-monospace, SFMono-Regular, Menlo, monospace',
   fontSizeXs: "0.75rem",
   lineHeightXs: "1rem",
   fontSizeSm: "0.875rem",
